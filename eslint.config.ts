@@ -5,9 +5,6 @@ export default sxzz({
   oxfmt: true,
   vue: true,
   pnpm: true,
-  baseline: {
-    ignoreFeatures: ['top-level-await'],
-  },
 }).append(
   {
     files: ['src/**/*.ts'],

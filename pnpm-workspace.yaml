@@ -49,7 +49,7 @@ catalogs:
     eslint-plugin-pnpm: ^1.9.1
     eslint-plugin-regexp: ^3.3.3
     eslint-plugin-sxzz: ^0.5.1
-    eslint-plugin-unicorn: ^76.0.0
+    eslint-plugin-unicorn: ^81.0.2
     eslint-plugin-unused-imports: ^4.4.1
     eslint-plugin-vuekit: ^11.0.0-beta.1
     eslint-plugin-yml: ^3.10.1
