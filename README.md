@@ -26,7 +26,7 @@ npm i -D @sxzz/eslint-config oxfmt
 
 `oxfmt` is a required peer dependency.
 
-Require Node.js `^22.23.0 || ^24.15.0 || >=26.0.0`, and ESLint >= 9.5.0.
+Require Node.js `^22.23.0 || ^24.15.0 || >=26.0.0`, and ESLint >= 10.4.0.
 
 ### Optional Dependencies
 
