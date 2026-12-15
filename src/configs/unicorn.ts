@@ -19,6 +19,8 @@ export const unicorn = (): Config[] => [
     name: 'sxzz/unicorn',
     rules: {
       'unicorn/consistent-arrow-return-style': 'off',
+      // Renames identifiers that may be public API, e.g. `subType`
+      'unicorn/consistent-compound-words': 'off',
       'unicorn/consistent-function-scoping': [
         'error',
         { checkArrowFunctions: false },
@@ -51,17 +53,14 @@ export const unicorn = (): Config[] => [
       'unicorn/no-mismatched-map-key': 'error',
       'unicorn/no-nonstandard-builtin-properties': 'off',
       'unicorn/no-object-methods-with-collections': 'error',
-      'unicorn/no-optional-chaining-on-undeclared-variable': 'error',
       'unicorn/no-process-exit': 'off',
       'unicorn/no-selector-as-dom-name': 'error',
       'unicorn/no-this-assignment': 'off',
-      'unicorn/no-uncalled-method': 'error',
       'unicorn/no-unnecessary-array-flat-map': 'error',
       'unicorn/no-unnecessary-splice': 'error',
       'unicorn/no-unreadable-array-destructuring': 'off',
       'unicorn/no-unreadable-object-destructuring': 'off',
       'unicorn/no-unsafe-json-serialization': 'error',
-      'unicorn/no-unsafe-property-key': 'error',
       // Removing `!!` breaks type predicate inference of TS array callbacks
       'unicorn/no-useless-boolean-cast': 'off',
       'unicorn/no-useless-undefined': [
@@ -81,6 +80,7 @@ export const unicorn = (): Config[] => [
         'error',
         { checkFallbackExpressions: false },
       ],
+      'unicorn/prefer-early-return': 'off',
       // covered by e18e/prefer-includes
       'unicorn/prefer-includes': 'off',
       'unicorn/prefer-module': 'off',
@@ -94,6 +94,8 @@ export const unicorn = (): Config[] => [
       // covered by e18e/prefer-url-canparse
       'unicorn/prefer-url-can-parse': 'off',
       'unicorn/require-array-sort-compare': 'off',
+      // Reports constant attribute names interpolated into selectors
+      'unicorn/require-css-escape': 'off',
       // https://github.com/sindresorhus/eslint-plugin-unicorn/issues/2710
       'unicorn/require-module-specifiers': 'off',
       'unicorn/single-line-block-comment-style': 'off',

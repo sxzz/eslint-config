@@ -81,6 +81,8 @@ export const javascript = (): Config[] => [
       'prefer-rest-params': 'error',
       'prefer-spread': 'error',
       'prefer-template': 'error',
+      // Radix 10 is then reported by `unicorn/prefer-number-coercion`
+      radix: 'error',
       'require-await': 'error',
       'sxzz/prefer-string-function': 'warn',
       'unicode-bom': ['error', 'never'],
