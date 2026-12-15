@@ -92,13 +92,19 @@ disabled since it's handled by ESLint rules:
 
 ```ts
 // oxfmt.config.ts
-import { oxfmtConfig } from '@sxzz/eslint-config/oxfmt'
-import { defineConfig } from 'oxfmt'
+export { default } from '@sxzz/eslint-config/oxfmt'
+```
 
-export default defineConfig({
-  ...oxfmtConfig,
+To override options, use `sxzz()`. `ignorePatterns` are appended to the
+defaults:
+
+```ts
+// oxfmt.config.ts
+import { sxzz } from '@sxzz/eslint-config/oxfmt'
+
+export default sxzz({
   // your overrides
-  ignorePatterns: [...oxfmtConfig.ignorePatterns, 'src/generated.ts'],
+  ignorePatterns: ['src/generated.ts'],
 })
 ```
 
