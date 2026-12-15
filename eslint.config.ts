@@ -1,9 +1,9 @@
 import { sxzz } from './src/index'
 
 export default sxzz({
+  // `prettier` is installed for type generation only
+  oxfmt: true,
   vue: true,
-  // `oxfmt` is only installed for type generation
-  oxfmt: false,
   pnpm: true,
   baseline: {
     ignoreFeatures: ['top-level-await'],

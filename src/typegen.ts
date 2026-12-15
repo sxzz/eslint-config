@@ -51,691 +51,696 @@ export interface Rules {
   '@eslint-community/eslint-comments/require-description'?: Linter.RuleEntry<EslintCommunityEslintCommentsRequireDescription>
   /**
    * Require that function overload signatures be consecutive
-   * @see https://typescript-eslint.io/rules/adjacent-overload-signatures
+   * @see https://typescript-eslint.io/rules/adjacent-overload-signatures/
    */
-  '@typescript-eslint/adjacent-overload-signatures'?: Linter.RuleEntry<[]>
+  '@typescript-eslint/adjacent-overload-signatures'?: Linter.RuleEntry<TypescriptEslintAdjacentOverloadSignatures>
   /**
    * Require consistently using either `T[]` or `Array<T>` for arrays
-   * @see https://typescript-eslint.io/rules/array-type
+   * @see https://typescript-eslint.io/rules/array-type/
    */
   '@typescript-eslint/array-type'?: Linter.RuleEntry<TypescriptEslintArrayType>
   /**
    * Disallow awaiting a value that is not a Thenable
-   * @see https://typescript-eslint.io/rules/await-thenable
+   * @see https://typescript-eslint.io/rules/await-thenable/
    */
   '@typescript-eslint/await-thenable'?: Linter.RuleEntry<TypescriptEslintAwaitThenable>
   /**
    * Disallow `@ts-<directive>` comments or require descriptions after directives
-   * @see https://typescript-eslint.io/rules/ban-ts-comment
+   * @see https://typescript-eslint.io/rules/ban-ts-comment/
    */
   '@typescript-eslint/ban-ts-comment'?: Linter.RuleEntry<TypescriptEslintBanTsComment>
   /**
    * Disallow `// tslint:<rule-flag>` comments
-   * @see https://typescript-eslint.io/rules/ban-tslint-comment
+   * @see https://typescript-eslint.io/rules/ban-tslint-comment/
    */
   '@typescript-eslint/ban-tslint-comment'?: Linter.RuleEntry<[]>
   /**
    * Enforce that literals on classes are exposed in a consistent style
-   * @see https://typescript-eslint.io/rules/class-literal-property-style
+   * @see https://typescript-eslint.io/rules/class-literal-property-style/
    */
   '@typescript-eslint/class-literal-property-style'?: Linter.RuleEntry<TypescriptEslintClassLiteralPropertyStyle>
   /**
    * Enforce that class methods utilize `this`
-   * @see https://typescript-eslint.io/rules/class-methods-use-this
+   * @see https://typescript-eslint.io/rules/class-methods-use-this/
    */
   '@typescript-eslint/class-methods-use-this'?: Linter.RuleEntry<TypescriptEslintClassMethodsUseThis>
   /**
    * Enforce specifying generic type arguments on type annotation or constructor name of a constructor call
-   * @see https://typescript-eslint.io/rules/consistent-generic-constructors
+   * @see https://typescript-eslint.io/rules/consistent-generic-constructors/
    */
   '@typescript-eslint/consistent-generic-constructors'?: Linter.RuleEntry<TypescriptEslintConsistentGenericConstructors>
   /**
    * Require or disallow the `Record` type
-   * @see https://typescript-eslint.io/rules/consistent-indexed-object-style
+   * @see https://typescript-eslint.io/rules/consistent-indexed-object-style/
    */
   '@typescript-eslint/consistent-indexed-object-style'?: Linter.RuleEntry<TypescriptEslintConsistentIndexedObjectStyle>
   /**
    * Require `return` statements to either always or never specify values
-   * @see https://typescript-eslint.io/rules/consistent-return
+   * @see https://typescript-eslint.io/rules/consistent-return/
    */
   '@typescript-eslint/consistent-return'?: Linter.RuleEntry<TypescriptEslintConsistentReturn>
   /**
    * Enforce consistent usage of type assertions
-   * @see https://typescript-eslint.io/rules/consistent-type-assertions
+   * @see https://typescript-eslint.io/rules/consistent-type-assertions/
    */
   '@typescript-eslint/consistent-type-assertions'?: Linter.RuleEntry<TypescriptEslintConsistentTypeAssertions>
   /**
    * Enforce type definitions to consistently use either `interface` or `type`
-   * @see https://typescript-eslint.io/rules/consistent-type-definitions
+   * @see https://typescript-eslint.io/rules/consistent-type-definitions/
    */
   '@typescript-eslint/consistent-type-definitions'?: Linter.RuleEntry<TypescriptEslintConsistentTypeDefinitions>
   /**
    * Enforce consistent usage of type exports
-   * @see https://typescript-eslint.io/rules/consistent-type-exports
+   * @see https://typescript-eslint.io/rules/consistent-type-exports/
    */
   '@typescript-eslint/consistent-type-exports'?: Linter.RuleEntry<TypescriptEslintConsistentTypeExports>
   /**
    * Enforce consistent usage of type imports
-   * @see https://typescript-eslint.io/rules/consistent-type-imports
+   * @see https://typescript-eslint.io/rules/consistent-type-imports/
    */
   '@typescript-eslint/consistent-type-imports'?: Linter.RuleEntry<TypescriptEslintConsistentTypeImports>
   /**
    * Enforce default parameters to be last
-   * @see https://typescript-eslint.io/rules/default-param-last
+   * @see https://typescript-eslint.io/rules/default-param-last/
    */
   '@typescript-eslint/default-param-last'?: Linter.RuleEntry<[]>
   /**
    * Enforce dot notation whenever possible
-   * @see https://typescript-eslint.io/rules/dot-notation
+   * @see https://typescript-eslint.io/rules/dot-notation/
    */
   '@typescript-eslint/dot-notation'?: Linter.RuleEntry<TypescriptEslintDotNotation>
   /**
    * Require explicit return types on functions and class methods
-   * @see https://typescript-eslint.io/rules/explicit-function-return-type
+   * @see https://typescript-eslint.io/rules/explicit-function-return-type/
    */
   '@typescript-eslint/explicit-function-return-type'?: Linter.RuleEntry<TypescriptEslintExplicitFunctionReturnType>
   /**
    * Require explicit accessibility modifiers on class properties and methods
-   * @see https://typescript-eslint.io/rules/explicit-member-accessibility
+   * @see https://typescript-eslint.io/rules/explicit-member-accessibility/
    */
   '@typescript-eslint/explicit-member-accessibility'?: Linter.RuleEntry<TypescriptEslintExplicitMemberAccessibility>
   /**
    * Require explicit return and argument types on exported functions' and classes' public class methods
-   * @see https://typescript-eslint.io/rules/explicit-module-boundary-types
+   * @see https://typescript-eslint.io/rules/explicit-module-boundary-types/
    */
   '@typescript-eslint/explicit-module-boundary-types'?: Linter.RuleEntry<TypescriptEslintExplicitModuleBoundaryTypes>
   /**
    * Require or disallow initialization in variable declarations
-   * @see https://typescript-eslint.io/rules/init-declarations
+   * @see https://typescript-eslint.io/rules/init-declarations/
    */
   '@typescript-eslint/init-declarations'?: Linter.RuleEntry<TypescriptEslintInitDeclarations>
   /**
    * Enforce a maximum number of parameters in function definitions
-   * @see https://typescript-eslint.io/rules/max-params
+   * @see https://typescript-eslint.io/rules/max-params/
    */
   '@typescript-eslint/max-params'?: Linter.RuleEntry<TypescriptEslintMaxParams>
   /**
    * Require a consistent member declaration order
-   * @see https://typescript-eslint.io/rules/member-ordering
+   * @see https://typescript-eslint.io/rules/member-ordering/
    */
   '@typescript-eslint/member-ordering'?: Linter.RuleEntry<TypescriptEslintMemberOrdering>
   /**
    * Enforce using a particular method signature syntax
-   * @see https://typescript-eslint.io/rules/method-signature-style
+   * @see https://typescript-eslint.io/rules/method-signature-style/
    */
   '@typescript-eslint/method-signature-style'?: Linter.RuleEntry<TypescriptEslintMethodSignatureStyle>
   /**
    * Enforce naming conventions for everything across a codebase
-   * @see https://typescript-eslint.io/rules/naming-convention
+   * @see https://typescript-eslint.io/rules/naming-convention/
    */
   '@typescript-eslint/naming-convention'?: Linter.RuleEntry<TypescriptEslintNamingConvention>
   /**
    * Disallow generic `Array` constructors
-   * @see https://typescript-eslint.io/rules/no-array-constructor
+   * @see https://typescript-eslint.io/rules/no-array-constructor/
    */
   '@typescript-eslint/no-array-constructor'?: Linter.RuleEntry<[]>
   /**
    * Disallow using the `delete` operator on array values
-   * @see https://typescript-eslint.io/rules/no-array-delete
+   * @see https://typescript-eslint.io/rules/no-array-delete/
    */
   '@typescript-eslint/no-array-delete'?: Linter.RuleEntry<[]>
   /**
    * Require `.toString()` and `.toLocaleString()` to only be called on objects which provide useful information when stringified
-   * @see https://typescript-eslint.io/rules/no-base-to-string
+   * @see https://typescript-eslint.io/rules/no-base-to-string/
    */
   '@typescript-eslint/no-base-to-string'?: Linter.RuleEntry<TypescriptEslintNoBaseToString>
   /**
    * Disallow non-null assertion in locations that may be confusing
-   * @see https://typescript-eslint.io/rules/no-confusing-non-null-assertion
+   * @see https://typescript-eslint.io/rules/no-confusing-non-null-assertion/
    */
   '@typescript-eslint/no-confusing-non-null-assertion'?: Linter.RuleEntry<[]>
   /**
    * Require expressions of type void to appear in statement position
-   * @see https://typescript-eslint.io/rules/no-confusing-void-expression
+   * @see https://typescript-eslint.io/rules/no-confusing-void-expression/
    */
   '@typescript-eslint/no-confusing-void-expression'?: Linter.RuleEntry<TypescriptEslintNoConfusingVoidExpression>
   /**
    * Disallow using code marked as `@deprecated`
-   * @see https://typescript-eslint.io/rules/no-deprecated
+   * @see https://typescript-eslint.io/rules/no-deprecated/
    */
   '@typescript-eslint/no-deprecated'?: Linter.RuleEntry<TypescriptEslintNoDeprecated>
   /**
    * Disallow duplicate class members
-   * @see https://typescript-eslint.io/rules/no-dupe-class-members
+   * @see https://typescript-eslint.io/rules/no-dupe-class-members/
    */
   '@typescript-eslint/no-dupe-class-members'?: Linter.RuleEntry<[]>
   /**
    * Disallow duplicate enum member values
-   * @see https://typescript-eslint.io/rules/no-duplicate-enum-values
+   * @see https://typescript-eslint.io/rules/no-duplicate-enum-values/
    */
   '@typescript-eslint/no-duplicate-enum-values'?: Linter.RuleEntry<[]>
   /**
    * Disallow duplicate constituents of union or intersection types
-   * @see https://typescript-eslint.io/rules/no-duplicate-type-constituents
+   * @see https://typescript-eslint.io/rules/no-duplicate-type-constituents/
    */
   '@typescript-eslint/no-duplicate-type-constituents'?: Linter.RuleEntry<TypescriptEslintNoDuplicateTypeConstituents>
   /**
    * Disallow using the `delete` operator on computed key expressions
-   * @see https://typescript-eslint.io/rules/no-dynamic-delete
+   * @see https://typescript-eslint.io/rules/no-dynamic-delete/
    */
   '@typescript-eslint/no-dynamic-delete'?: Linter.RuleEntry<[]>
   /**
    * Disallow empty functions
-   * @see https://typescript-eslint.io/rules/no-empty-function
+   * @see https://typescript-eslint.io/rules/no-empty-function/
    */
   '@typescript-eslint/no-empty-function'?: Linter.RuleEntry<TypescriptEslintNoEmptyFunction>
   /**
    * Disallow the declaration of empty interfaces
-   * @see https://typescript-eslint.io/rules/no-empty-interface
+   * @see https://typescript-eslint.io/rules/no-empty-interface/
    * @deprecated
    */
   '@typescript-eslint/no-empty-interface'?: Linter.RuleEntry<TypescriptEslintNoEmptyInterface>
   /**
    * Disallow accidentally using the "empty object" type
-   * @see https://typescript-eslint.io/rules/no-empty-object-type
+   * @see https://typescript-eslint.io/rules/no-empty-object-type/
    */
   '@typescript-eslint/no-empty-object-type'?: Linter.RuleEntry<TypescriptEslintNoEmptyObjectType>
   /**
    * Disallow the `any` type
-   * @see https://typescript-eslint.io/rules/no-explicit-any
+   * @see https://typescript-eslint.io/rules/no-explicit-any/
    */
   '@typescript-eslint/no-explicit-any'?: Linter.RuleEntry<TypescriptEslintNoExplicitAny>
   /**
    * Disallow extra non-null assertions
-   * @see https://typescript-eslint.io/rules/no-extra-non-null-assertion
+   * @see https://typescript-eslint.io/rules/no-extra-non-null-assertion/
    */
   '@typescript-eslint/no-extra-non-null-assertion'?: Linter.RuleEntry<[]>
   /**
    * Disallow classes used as namespaces
-   * @see https://typescript-eslint.io/rules/no-extraneous-class
+   * @see https://typescript-eslint.io/rules/no-extraneous-class/
    */
   '@typescript-eslint/no-extraneous-class'?: Linter.RuleEntry<TypescriptEslintNoExtraneousClass>
   /**
    * Require Promise-like statements to be handled appropriately
-   * @see https://typescript-eslint.io/rules/no-floating-promises
+   * @see https://typescript-eslint.io/rules/no-floating-promises/
    */
   '@typescript-eslint/no-floating-promises'?: Linter.RuleEntry<TypescriptEslintNoFloatingPromises>
   /**
    * Disallow iterating over an array with a for-in loop
-   * @see https://typescript-eslint.io/rules/no-for-in-array
+   * @see https://typescript-eslint.io/rules/no-for-in-array/
    */
   '@typescript-eslint/no-for-in-array'?: Linter.RuleEntry<[]>
   /**
    * Disallow type operations that resolve to the "empty object" type
-   * @see https://typescript-eslint.io/rules/no-generated-empty-object-type
+   * @see https://typescript-eslint.io/rules/no-generated-empty-object-type/
    */
   '@typescript-eslint/no-generated-empty-object-type'?: Linter.RuleEntry<[]>
   /**
    * Disallow the use of `eval()`-like functions
-   * @see https://typescript-eslint.io/rules/no-implied-eval
+   * @see https://typescript-eslint.io/rules/no-implied-eval/
    */
   '@typescript-eslint/no-implied-eval'?: Linter.RuleEntry<[]>
   /**
    * Enforce the use of top-level import type qualifier when an import only has specifiers with inline type qualifiers
-   * @see https://typescript-eslint.io/rules/no-import-type-side-effects
+   * @see https://typescript-eslint.io/rules/no-import-type-side-effects/
    */
   '@typescript-eslint/no-import-type-side-effects'?: Linter.RuleEntry<[]>
   /**
    * Disallow explicit type declarations for variables or parameters initialized to a number, string, or boolean
-   * @see https://typescript-eslint.io/rules/no-inferrable-types
+   * @see https://typescript-eslint.io/rules/no-inferrable-types/
    */
   '@typescript-eslint/no-inferrable-types'?: Linter.RuleEntry<TypescriptEslintNoInferrableTypes>
   /**
    * Disallow `this` keywords outside of classes or class-like objects
-   * @see https://typescript-eslint.io/rules/no-invalid-this
+   * @see https://typescript-eslint.io/rules/no-invalid-this/
    */
   '@typescript-eslint/no-invalid-this'?: Linter.RuleEntry<TypescriptEslintNoInvalidThis>
   /**
    * Disallow `void` type outside of generic or return types
-   * @see https://typescript-eslint.io/rules/no-invalid-void-type
+   * @see https://typescript-eslint.io/rules/no-invalid-void-type/
    */
   '@typescript-eslint/no-invalid-void-type'?: Linter.RuleEntry<TypescriptEslintNoInvalidVoidType>
   /**
    * Disallow function declarations that contain unsafe references inside loop statements
-   * @see https://typescript-eslint.io/rules/no-loop-func
+   * @see https://typescript-eslint.io/rules/no-loop-func/
    * @deprecated
    */
   '@typescript-eslint/no-loop-func'?: Linter.RuleEntry<[]>
   /**
    * Disallow literal numbers that lose precision
-   * @see https://typescript-eslint.io/rules/no-loss-of-precision
+   * @see https://typescript-eslint.io/rules/no-loss-of-precision/
    * @deprecated
    */
   '@typescript-eslint/no-loss-of-precision'?: Linter.RuleEntry<[]>
   /**
    * Disallow magic numbers
-   * @see https://typescript-eslint.io/rules/no-magic-numbers
+   * @see https://typescript-eslint.io/rules/no-magic-numbers/
    */
   '@typescript-eslint/no-magic-numbers'?: Linter.RuleEntry<TypescriptEslintNoMagicNumbers>
   /**
    * Disallow the `void` operator except when used to discard a value
-   * @see https://typescript-eslint.io/rules/no-meaningless-void-operator
+   * @see https://typescript-eslint.io/rules/no-meaningless-void-operator/
    */
   '@typescript-eslint/no-meaningless-void-operator'?: Linter.RuleEntry<TypescriptEslintNoMeaninglessVoidOperator>
   /**
    * Enforce valid definition of `new` and `constructor`
-   * @see https://typescript-eslint.io/rules/no-misused-new
+   * @see https://typescript-eslint.io/rules/no-misused-new/
    */
   '@typescript-eslint/no-misused-new'?: Linter.RuleEntry<[]>
   /**
    * Disallow Promises in places not designed to handle them
-   * @see https://typescript-eslint.io/rules/no-misused-promises
+   * @see https://typescript-eslint.io/rules/no-misused-promises/
    */
   '@typescript-eslint/no-misused-promises'?: Linter.RuleEntry<TypescriptEslintNoMisusedPromises>
   /**
    * Disallow using the spread operator when it might cause unexpected behavior
-   * @see https://typescript-eslint.io/rules/no-misused-spread
+   * @see https://typescript-eslint.io/rules/no-misused-spread/
    */
   '@typescript-eslint/no-misused-spread'?: Linter.RuleEntry<TypescriptEslintNoMisusedSpread>
   /**
    * Disallow enums from having both number and string members
-   * @see https://typescript-eslint.io/rules/no-mixed-enums
+   * @see https://typescript-eslint.io/rules/no-mixed-enums/
    */
   '@typescript-eslint/no-mixed-enums'?: Linter.RuleEntry<[]>
   /**
    * Disallow TypeScript namespaces
-   * @see https://typescript-eslint.io/rules/no-namespace
+   * @see https://typescript-eslint.io/rules/no-namespace/
    */
   '@typescript-eslint/no-namespace'?: Linter.RuleEntry<TypescriptEslintNoNamespace>
   /**
    * Disallow non-null assertions in the left operand of a nullish coalescing operator
-   * @see https://typescript-eslint.io/rules/no-non-null-asserted-nullish-coalescing
+   * @see https://typescript-eslint.io/rules/no-non-null-asserted-nullish-coalescing/
    */
   '@typescript-eslint/no-non-null-asserted-nullish-coalescing'?: Linter.RuleEntry<[]>
   /**
    * Disallow non-null assertions after an optional chain expression
-   * @see https://typescript-eslint.io/rules/no-non-null-asserted-optional-chain
+   * @see https://typescript-eslint.io/rules/no-non-null-asserted-optional-chain/
    */
   '@typescript-eslint/no-non-null-asserted-optional-chain'?: Linter.RuleEntry<[]>
   /**
    * Disallow non-null assertions using the `!` postfix operator
-   * @see https://typescript-eslint.io/rules/no-non-null-assertion
+   * @see https://typescript-eslint.io/rules/no-non-null-assertion/
    */
   '@typescript-eslint/no-non-null-assertion'?: Linter.RuleEntry<[]>
   /**
    * Disallow variable redeclaration
-   * @see https://typescript-eslint.io/rules/no-redeclare
+   * @see https://typescript-eslint.io/rules/no-redeclare/
    */
   '@typescript-eslint/no-redeclare'?: Linter.RuleEntry<TypescriptEslintNoRedeclare>
   /**
    * Disallow members of unions and intersections that do nothing or override type information
-   * @see https://typescript-eslint.io/rules/no-redundant-type-constituents
+   * @see https://typescript-eslint.io/rules/no-redundant-type-constituents/
    */
   '@typescript-eslint/no-redundant-type-constituents'?: Linter.RuleEntry<[]>
   /**
    * Disallow invocation of `require()`
-   * @see https://typescript-eslint.io/rules/no-require-imports
+   * @see https://typescript-eslint.io/rules/no-require-imports/
    */
   '@typescript-eslint/no-require-imports'?: Linter.RuleEntry<TypescriptEslintNoRequireImports>
   /**
    * Disallow specified modules when loaded by `import`
-   * @see https://typescript-eslint.io/rules/no-restricted-imports
+   * @see https://typescript-eslint.io/rules/no-restricted-imports/
    * @deprecated
    */
   '@typescript-eslint/no-restricted-imports'?: Linter.RuleEntry<TypescriptEslintNoRestrictedImports>
   /**
    * Disallow certain types
-   * @see https://typescript-eslint.io/rules/no-restricted-types
+   * @see https://typescript-eslint.io/rules/no-restricted-types/
    */
   '@typescript-eslint/no-restricted-types'?: Linter.RuleEntry<TypescriptEslintNoRestrictedTypes>
   /**
    * Disallow variable declarations from shadowing variables declared in the outer scope
-   * @see https://typescript-eslint.io/rules/no-shadow
+   * @see https://typescript-eslint.io/rules/no-shadow/
    */
   '@typescript-eslint/no-shadow'?: Linter.RuleEntry<TypescriptEslintNoShadow>
   /**
    * Disallow aliasing `this`
-   * @see https://typescript-eslint.io/rules/no-this-alias
+   * @see https://typescript-eslint.io/rules/no-this-alias/
    */
   '@typescript-eslint/no-this-alias'?: Linter.RuleEntry<TypescriptEslintNoThisAlias>
   /**
    * Disallow type aliases
-   * @see https://typescript-eslint.io/rules/no-type-alias
+   * @see https://typescript-eslint.io/rules/no-type-alias/
    * @deprecated
    */
   '@typescript-eslint/no-type-alias'?: Linter.RuleEntry<TypescriptEslintNoTypeAlias>
   /**
    * Disallow unnecessary equality comparisons against boolean literals
-   * @see https://typescript-eslint.io/rules/no-unnecessary-boolean-literal-compare
+   * @see https://typescript-eslint.io/rules/no-unnecessary-boolean-literal-compare/
    */
   '@typescript-eslint/no-unnecessary-boolean-literal-compare'?: Linter.RuleEntry<TypescriptEslintNoUnnecessaryBooleanLiteralCompare>
   /**
    * Disallow conditionals where the type is always truthy or always falsy
-   * @see https://typescript-eslint.io/rules/no-unnecessary-condition
+   * @see https://typescript-eslint.io/rules/no-unnecessary-condition/
    */
   '@typescript-eslint/no-unnecessary-condition'?: Linter.RuleEntry<TypescriptEslintNoUnnecessaryCondition>
   /**
    * Disallow unnecessary assignment of constructor property parameter
-   * @see https://typescript-eslint.io/rules/no-unnecessary-parameter-property-assignment
+   * @see https://typescript-eslint.io/rules/no-unnecessary-parameter-property-assignment/
    */
   '@typescript-eslint/no-unnecessary-parameter-property-assignment'?: Linter.RuleEntry<[]>
   /**
    * Disallow unnecessary namespace qualifiers
-   * @see https://typescript-eslint.io/rules/no-unnecessary-qualifier
+   * @see https://typescript-eslint.io/rules/no-unnecessary-qualifier/
    */
   '@typescript-eslint/no-unnecessary-qualifier'?: Linter.RuleEntry<[]>
   /**
    * Disallow unnecessary template expressions
-   * @see https://typescript-eslint.io/rules/no-unnecessary-template-expression
+   * @see https://typescript-eslint.io/rules/no-unnecessary-template-expression/
    */
   '@typescript-eslint/no-unnecessary-template-expression'?: Linter.RuleEntry<[]>
   /**
    * Disallow type arguments that are equal to the default
-   * @see https://typescript-eslint.io/rules/no-unnecessary-type-arguments
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-arguments/
    */
   '@typescript-eslint/no-unnecessary-type-arguments'?: Linter.RuleEntry<[]>
   /**
    * Disallow type assertions that do not change the type of an expression
-   * @see https://typescript-eslint.io/rules/no-unnecessary-type-assertion
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-assertion/
    */
   '@typescript-eslint/no-unnecessary-type-assertion'?: Linter.RuleEntry<TypescriptEslintNoUnnecessaryTypeAssertion>
   /**
    * Disallow unnecessary constraints on generic types
-   * @see https://typescript-eslint.io/rules/no-unnecessary-type-constraint
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-constraint/
    */
   '@typescript-eslint/no-unnecessary-type-constraint'?: Linter.RuleEntry<[]>
   /**
    * Disallow conversion idioms when they do not change the type or value of the expression
-   * @see https://typescript-eslint.io/rules/no-unnecessary-type-conversion
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-conversion/
    */
   '@typescript-eslint/no-unnecessary-type-conversion'?: Linter.RuleEntry<[]>
   /**
    * Disallow type parameters that aren't used multiple times
-   * @see https://typescript-eslint.io/rules/no-unnecessary-type-parameters
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-parameters/
    */
   '@typescript-eslint/no-unnecessary-type-parameters'?: Linter.RuleEntry<[]>
   /**
    * Disallow calling a function with a value with type `any`
-   * @see https://typescript-eslint.io/rules/no-unsafe-argument
+   * @see https://typescript-eslint.io/rules/no-unsafe-argument/
    */
   '@typescript-eslint/no-unsafe-argument'?: Linter.RuleEntry<[]>
   /**
    * Disallow assigning a value with type `any` to variables and properties
-   * @see https://typescript-eslint.io/rules/no-unsafe-assignment
+   * @see https://typescript-eslint.io/rules/no-unsafe-assignment/
    */
   '@typescript-eslint/no-unsafe-assignment'?: Linter.RuleEntry<[]>
   /**
    * Disallow calling a value with type `any`
-   * @see https://typescript-eslint.io/rules/no-unsafe-call
+   * @see https://typescript-eslint.io/rules/no-unsafe-call/
    */
   '@typescript-eslint/no-unsafe-call'?: Linter.RuleEntry<[]>
   /**
+   * Disallow assigning non-instance values to class instance typed locations
+   * @see https://typescript-eslint.io/rules/no-unsafe-class-instance-assignment/
+   */
+  '@typescript-eslint/no-unsafe-class-instance-assignment'?: Linter.RuleEntry<[]>
+  /**
    * Disallow unsafe declaration merging
-   * @see https://typescript-eslint.io/rules/no-unsafe-declaration-merging
+   * @see https://typescript-eslint.io/rules/no-unsafe-declaration-merging/
    */
   '@typescript-eslint/no-unsafe-declaration-merging'?: Linter.RuleEntry<[]>
   /**
    * Disallow assigning non-enum values to enum typed locations
-   * @see https://typescript-eslint.io/rules/no-unsafe-enum-assignment
+   * @see https://typescript-eslint.io/rules/no-unsafe-enum-assignment/
    */
   '@typescript-eslint/no-unsafe-enum-assignment'?: Linter.RuleEntry<[]>
   /**
    * Disallow comparing an enum value with a non-enum value
-   * @see https://typescript-eslint.io/rules/no-unsafe-enum-comparison
+   * @see https://typescript-eslint.io/rules/no-unsafe-enum-comparison/
    */
   '@typescript-eslint/no-unsafe-enum-comparison'?: Linter.RuleEntry<[]>
   /**
    * Disallow using the unsafe built-in Function type
-   * @see https://typescript-eslint.io/rules/no-unsafe-function-type
+   * @see https://typescript-eslint.io/rules/no-unsafe-function-type/
    */
   '@typescript-eslint/no-unsafe-function-type'?: Linter.RuleEntry<[]>
   /**
    * Disallow member access on a value with type `any`
-   * @see https://typescript-eslint.io/rules/no-unsafe-member-access
+   * @see https://typescript-eslint.io/rules/no-unsafe-member-access/
    */
   '@typescript-eslint/no-unsafe-member-access'?: Linter.RuleEntry<TypescriptEslintNoUnsafeMemberAccess>
   /**
    * Disallow returning a value with type `any` from a function
-   * @see https://typescript-eslint.io/rules/no-unsafe-return
+   * @see https://typescript-eslint.io/rules/no-unsafe-return/
    */
   '@typescript-eslint/no-unsafe-return'?: Linter.RuleEntry<[]>
   /**
    * Disallow type assertions that narrow a type
-   * @see https://typescript-eslint.io/rules/no-unsafe-type-assertion
+   * @see https://typescript-eslint.io/rules/no-unsafe-type-assertion/
    */
   '@typescript-eslint/no-unsafe-type-assertion'?: Linter.RuleEntry<[]>
   /**
    * Require unary negation to take a number
-   * @see https://typescript-eslint.io/rules/no-unsafe-unary-minus
+   * @see https://typescript-eslint.io/rules/no-unsafe-unary-minus/
    */
   '@typescript-eslint/no-unsafe-unary-minus'?: Linter.RuleEntry<[]>
   /**
    * Disallow unused expressions
-   * @see https://typescript-eslint.io/rules/no-unused-expressions
+   * @see https://typescript-eslint.io/rules/no-unused-expressions/
    */
   '@typescript-eslint/no-unused-expressions'?: Linter.RuleEntry<TypescriptEslintNoUnusedExpressions>
   /**
    * Disallow unused private class members
-   * @see https://typescript-eslint.io/rules/no-unused-private-class-members
+   * @see https://typescript-eslint.io/rules/no-unused-private-class-members/
    */
   '@typescript-eslint/no-unused-private-class-members'?: Linter.RuleEntry<[]>
   /**
    * Disallow unused variables
-   * @see https://typescript-eslint.io/rules/no-unused-vars
+   * @see https://typescript-eslint.io/rules/no-unused-vars/
    */
   '@typescript-eslint/no-unused-vars'?: Linter.RuleEntry<TypescriptEslintNoUnusedVars>
   /**
    * Disallow the use of variables before they are defined
-   * @see https://typescript-eslint.io/rules/no-use-before-define
+   * @see https://typescript-eslint.io/rules/no-use-before-define/
    */
   '@typescript-eslint/no-use-before-define'?: Linter.RuleEntry<TypescriptEslintNoUseBeforeDefine>
   /**
    * Disallow unnecessary constructors
-   * @see https://typescript-eslint.io/rules/no-useless-constructor
+   * @see https://typescript-eslint.io/rules/no-useless-constructor/
    */
   '@typescript-eslint/no-useless-constructor'?: Linter.RuleEntry<[]>
   /**
    * Disallow default values that will never be used
-   * @see https://typescript-eslint.io/rules/no-useless-default-assignment
+   * @see https://typescript-eslint.io/rules/no-useless-default-assignment/
    */
   '@typescript-eslint/no-useless-default-assignment'?: Linter.RuleEntry<TypescriptEslintNoUselessDefaultAssignment>
   /**
    * Disallow empty exports that don't change anything in a module file
-   * @see https://typescript-eslint.io/rules/no-useless-empty-export
+   * @see https://typescript-eslint.io/rules/no-useless-empty-export/
    */
   '@typescript-eslint/no-useless-empty-export'?: Linter.RuleEntry<[]>
   /**
    * Disallow `require` statements except in import statements
-   * @see https://typescript-eslint.io/rules/no-var-requires
+   * @see https://typescript-eslint.io/rules/no-var-requires/
    * @deprecated
    */
   '@typescript-eslint/no-var-requires'?: Linter.RuleEntry<TypescriptEslintNoVarRequires>
   /**
    * Disallow using confusing built-in primitive class wrappers
-   * @see https://typescript-eslint.io/rules/no-wrapper-object-types
+   * @see https://typescript-eslint.io/rules/no-wrapper-object-types/
    */
   '@typescript-eslint/no-wrapper-object-types'?: Linter.RuleEntry<[]>
   /**
    * Enforce non-null assertions over explicit type assertions
-   * @see https://typescript-eslint.io/rules/non-nullable-type-assertion-style
+   * @see https://typescript-eslint.io/rules/non-nullable-type-assertion-style/
    */
   '@typescript-eslint/non-nullable-type-assertion-style'?: Linter.RuleEntry<[]>
   /**
    * Disallow throwing non-`Error` values as exceptions
-   * @see https://typescript-eslint.io/rules/only-throw-error
+   * @see https://typescript-eslint.io/rules/only-throw-error/
    */
   '@typescript-eslint/only-throw-error'?: Linter.RuleEntry<TypescriptEslintOnlyThrowError>
   /**
    * Require or disallow parameter properties in class constructors
-   * @see https://typescript-eslint.io/rules/parameter-properties
+   * @see https://typescript-eslint.io/rules/parameter-properties/
    */
   '@typescript-eslint/parameter-properties'?: Linter.RuleEntry<TypescriptEslintParameterProperties>
   /**
    * Enforce the use of `as const` over literal type
-   * @see https://typescript-eslint.io/rules/prefer-as-const
+   * @see https://typescript-eslint.io/rules/prefer-as-const/
    */
   '@typescript-eslint/prefer-as-const'?: Linter.RuleEntry<[]>
   /**
    * Require destructuring from arrays and/or objects
-   * @see https://typescript-eslint.io/rules/prefer-destructuring
+   * @see https://typescript-eslint.io/rules/prefer-destructuring/
    */
   '@typescript-eslint/prefer-destructuring'?: Linter.RuleEntry<TypescriptEslintPreferDestructuring>
   /**
    * Require each enum member value to be explicitly initialized
-   * @see https://typescript-eslint.io/rules/prefer-enum-initializers
+   * @see https://typescript-eslint.io/rules/prefer-enum-initializers/
    */
   '@typescript-eslint/prefer-enum-initializers'?: Linter.RuleEntry<[]>
   /**
    * Enforce the use of Array.prototype.find() over Array.prototype.filter() followed by [0] when looking for a single result
-   * @see https://typescript-eslint.io/rules/prefer-find
+   * @see https://typescript-eslint.io/rules/prefer-find/
    */
   '@typescript-eslint/prefer-find'?: Linter.RuleEntry<[]>
   /**
    * Enforce the use of `for-of` loop over the standard `for` loop where possible
-   * @see https://typescript-eslint.io/rules/prefer-for-of
+   * @see https://typescript-eslint.io/rules/prefer-for-of/
    */
   '@typescript-eslint/prefer-for-of'?: Linter.RuleEntry<[]>
   /**
    * Enforce using function types instead of interfaces with call signatures
-   * @see https://typescript-eslint.io/rules/prefer-function-type
+   * @see https://typescript-eslint.io/rules/prefer-function-type/
    */
   '@typescript-eslint/prefer-function-type'?: Linter.RuleEntry<[]>
   /**
    * Enforce `includes` method over `indexOf` method
-   * @see https://typescript-eslint.io/rules/prefer-includes
+   * @see https://typescript-eslint.io/rules/prefer-includes/
    */
   '@typescript-eslint/prefer-includes'?: Linter.RuleEntry<[]>
   /**
    * Require all enum members to be literal values
-   * @see https://typescript-eslint.io/rules/prefer-literal-enum-member
+   * @see https://typescript-eslint.io/rules/prefer-literal-enum-member/
    */
   '@typescript-eslint/prefer-literal-enum-member'?: Linter.RuleEntry<TypescriptEslintPreferLiteralEnumMember>
   /**
    * Require using `namespace` keyword over `module` keyword to declare custom TypeScript modules
-   * @see https://typescript-eslint.io/rules/prefer-namespace-keyword
+   * @see https://typescript-eslint.io/rules/prefer-namespace-keyword/
    */
   '@typescript-eslint/prefer-namespace-keyword'?: Linter.RuleEntry<[]>
   /**
    * Enforce using the nullish coalescing operator instead of logical assignments or chaining
-   * @see https://typescript-eslint.io/rules/prefer-nullish-coalescing
+   * @see https://typescript-eslint.io/rules/prefer-nullish-coalescing/
    */
   '@typescript-eslint/prefer-nullish-coalescing'?: Linter.RuleEntry<TypescriptEslintPreferNullishCoalescing>
   /**
    * Enforce using concise optional chain expressions instead of chained logical ands, negated logical ors, or empty objects
-   * @see https://typescript-eslint.io/rules/prefer-optional-chain
+   * @see https://typescript-eslint.io/rules/prefer-optional-chain/
    */
   '@typescript-eslint/prefer-optional-chain'?: Linter.RuleEntry<TypescriptEslintPreferOptionalChain>
   /**
    * Require using Error objects as Promise rejection reasons
-   * @see https://typescript-eslint.io/rules/prefer-promise-reject-errors
+   * @see https://typescript-eslint.io/rules/prefer-promise-reject-errors/
    */
   '@typescript-eslint/prefer-promise-reject-errors'?: Linter.RuleEntry<TypescriptEslintPreferPromiseRejectErrors>
   /**
    * Require private members to be marked as `readonly` if they're never modified outside of the constructor
-   * @see https://typescript-eslint.io/rules/prefer-readonly
+   * @see https://typescript-eslint.io/rules/prefer-readonly/
    */
   '@typescript-eslint/prefer-readonly'?: Linter.RuleEntry<TypescriptEslintPreferReadonly>
   /**
    * Require function parameters to be typed as `readonly` to prevent accidental mutation of inputs
-   * @see https://typescript-eslint.io/rules/prefer-readonly-parameter-types
+   * @see https://typescript-eslint.io/rules/prefer-readonly-parameter-types/
    */
   '@typescript-eslint/prefer-readonly-parameter-types'?: Linter.RuleEntry<TypescriptEslintPreferReadonlyParameterTypes>
   /**
    * Enforce using type parameter when calling `Array#reduce` instead of using a type assertion
-   * @see https://typescript-eslint.io/rules/prefer-reduce-type-parameter
+   * @see https://typescript-eslint.io/rules/prefer-reduce-type-parameter/
    */
   '@typescript-eslint/prefer-reduce-type-parameter'?: Linter.RuleEntry<[]>
   /**
    * Enforce `RegExp#exec` over `String#match` if no global flag is provided
-   * @see https://typescript-eslint.io/rules/prefer-regexp-exec
+   * @see https://typescript-eslint.io/rules/prefer-regexp-exec/
    */
   '@typescript-eslint/prefer-regexp-exec'?: Linter.RuleEntry<[]>
   /**
    * Enforce that `this` is used when only `this` type is returned
-   * @see https://typescript-eslint.io/rules/prefer-return-this-type
+   * @see https://typescript-eslint.io/rules/prefer-return-this-type/
    */
   '@typescript-eslint/prefer-return-this-type'?: Linter.RuleEntry<[]>
   /**
    * Enforce using `String#startsWith` and `String#endsWith` over other equivalent methods of checking substrings
-   * @see https://typescript-eslint.io/rules/prefer-string-starts-ends-with
+   * @see https://typescript-eslint.io/rules/prefer-string-starts-ends-with/
    */
   '@typescript-eslint/prefer-string-starts-ends-with'?: Linter.RuleEntry<TypescriptEslintPreferStringStartsEndsWith>
   /**
    * Enforce using `@ts-expect-error` over `@ts-ignore`
-   * @see https://typescript-eslint.io/rules/prefer-ts-expect-error
+   * @see https://typescript-eslint.io/rules/prefer-ts-expect-error/
    * @deprecated
    */
   '@typescript-eslint/prefer-ts-expect-error'?: Linter.RuleEntry<[]>
   /**
    * Require any function or method that returns a Promise to be marked async
-   * @see https://typescript-eslint.io/rules/promise-function-async
+   * @see https://typescript-eslint.io/rules/promise-function-async/
    */
   '@typescript-eslint/promise-function-async'?: Linter.RuleEntry<TypescriptEslintPromiseFunctionAsync>
   /**
    * Enforce that `get()` types should be assignable to their equivalent `set()` type
-   * @see https://typescript-eslint.io/rules/related-getter-setter-pairs
+   * @see https://typescript-eslint.io/rules/related-getter-setter-pairs/
    */
   '@typescript-eslint/related-getter-setter-pairs'?: Linter.RuleEntry<[]>
   /**
    * Require `Array#sort` and `Array#toSorted` calls to always provide a `compareFunction`
-   * @see https://typescript-eslint.io/rules/require-array-sort-compare
+   * @see https://typescript-eslint.io/rules/require-array-sort-compare/
    */
   '@typescript-eslint/require-array-sort-compare'?: Linter.RuleEntry<TypescriptEslintRequireArraySortCompare>
   /**
    * Disallow async functions which do not return promises and have no `await` expression
-   * @see https://typescript-eslint.io/rules/require-await
+   * @see https://typescript-eslint.io/rules/require-await/
    */
   '@typescript-eslint/require-await'?: Linter.RuleEntry<[]>
   /**
    * Require both operands of addition to be the same type and be `bigint`, `number`, or `string`
-   * @see https://typescript-eslint.io/rules/restrict-plus-operands
+   * @see https://typescript-eslint.io/rules/restrict-plus-operands/
    */
   '@typescript-eslint/restrict-plus-operands'?: Linter.RuleEntry<TypescriptEslintRestrictPlusOperands>
   /**
    * Enforce template literal expressions to be of `string` type
-   * @see https://typescript-eslint.io/rules/restrict-template-expressions
+   * @see https://typescript-eslint.io/rules/restrict-template-expressions/
    */
   '@typescript-eslint/restrict-template-expressions'?: Linter.RuleEntry<TypescriptEslintRestrictTemplateExpressions>
   /**
    * Enforce consistent awaiting of returned promises
-   * @see https://typescript-eslint.io/rules/return-await
+   * @see https://typescript-eslint.io/rules/return-await/
    */
   '@typescript-eslint/return-await'?: Linter.RuleEntry<TypescriptEslintReturnAwait>
   /**
    * Enforce constituents of a type union/intersection to be sorted alphabetically
-   * @see https://typescript-eslint.io/rules/sort-type-constituents
+   * @see https://typescript-eslint.io/rules/sort-type-constituents/
    * @deprecated
    */
   '@typescript-eslint/sort-type-constituents'?: Linter.RuleEntry<TypescriptEslintSortTypeConstituents>
   /**
    * Disallow certain types in boolean expressions
-   * @see https://typescript-eslint.io/rules/strict-boolean-expressions
+   * @see https://typescript-eslint.io/rules/strict-boolean-expressions/
    */
   '@typescript-eslint/strict-boolean-expressions'?: Linter.RuleEntry<TypescriptEslintStrictBooleanExpressions>
   /**
    * Disallow passing a value-returning function in a position accepting a void function
-   * @see https://typescript-eslint.io/rules/strict-void-return
+   * @see https://typescript-eslint.io/rules/strict-void-return/
    */
   '@typescript-eslint/strict-void-return'?: Linter.RuleEntry<TypescriptEslintStrictVoidReturn>
   /**
    * Require switch-case statements to be exhaustive
-   * @see https://typescript-eslint.io/rules/switch-exhaustiveness-check
+   * @see https://typescript-eslint.io/rules/switch-exhaustiveness-check/
    */
   '@typescript-eslint/switch-exhaustiveness-check'?: Linter.RuleEntry<TypescriptEslintSwitchExhaustivenessCheck>
   /**
    * Disallow certain triple slash directives in favor of ES6-style import declarations
-   * @see https://typescript-eslint.io/rules/triple-slash-reference
+   * @see https://typescript-eslint.io/rules/triple-slash-reference/
    */
   '@typescript-eslint/triple-slash-reference'?: Linter.RuleEntry<TypescriptEslintTripleSlashReference>
   /**
    * Require type annotations in certain places
-   * @see https://typescript-eslint.io/rules/typedef
+   * @see https://typescript-eslint.io/rules/typedef/
    * @deprecated
    */
   '@typescript-eslint/typedef'?: Linter.RuleEntry<TypescriptEslintTypedef>
   /**
    * Enforce unbound methods are called with their expected scope
-   * @see https://typescript-eslint.io/rules/unbound-method
+   * @see https://typescript-eslint.io/rules/unbound-method/
    */
   '@typescript-eslint/unbound-method'?: Linter.RuleEntry<TypescriptEslintUnboundMethod>
   /**
    * Disallow two overloads that could be unified into one with a union or an optional/rest parameter
-   * @see https://typescript-eslint.io/rules/unified-signatures
+   * @see https://typescript-eslint.io/rules/unified-signatures/
    */
   '@typescript-eslint/unified-signatures'?: Linter.RuleEntry<TypescriptEslintUnifiedSignatures>
   /**
    * Enforce typing arguments in Promise rejection callbacks as `unknown`
-   * @see https://typescript-eslint.io/rules/use-unknown-in-catch-callback-variable
+   * @see https://typescript-eslint.io/rules/use-unknown-in-catch-callback-variable/
    */
   '@typescript-eslint/use-unknown-in-catch-callback-variable'?: Linter.RuleEntry<[]>
   /**
@@ -1650,10 +1655,10 @@ export interface Rules {
    */
   'jsdoc/implements-on-classes'?: Linter.RuleEntry<JsdocImplementsOnClasses>
   /**
-   * Reports if JSDoc `import()` statements point to a package which is not listed in `dependencies` or `devDependencies`
+   * Reports if JSDoc `import()` statements or `@import` tags point to a package which is not listed in `dependencies` or `devDependencies`
    * @see https://github.com/gajus/eslint-plugin-jsdoc/blob/main/docs/rules/imports-as-dependencies.md#repos-sticky-header
    */
-  'jsdoc/imports-as-dependencies'?: Linter.RuleEntry<[]>
+  'jsdoc/imports-as-dependencies'?: Linter.RuleEntry<JsdocImportsAsDependencies>
   /**
    * This rule reports doc comments that only restate their attached name.
    * @see https://github.com/gajus/eslint-plugin-jsdoc/blob/main/docs/rules/informative-docs.md#repos-sticky-header
@@ -3451,6 +3456,11 @@ export interface Rules {
    * @see https://github.com/eslint-community/eslint-plugin-n/blob/HEAD/docs/rules/process-exit-as-throw.md
    */
   'node/process-exit-as-throw'?: Linter.RuleEntry<[]>
+  /**
+   * require a timeout or signal for child processes
+   * @see https://github.com/eslint-community/eslint-plugin-n/blob/HEAD/docs/rules/require-child-process-timeout.md
+   */
+  'node/require-child-process-timeout'?: Linter.RuleEntry<[]>
   /**
    * require correct usage of hashbang
    * @see https://github.com/eslint-community/eslint-plugin-n/blob/HEAD/docs/rules/hashbang.md
@@ -6175,7 +6185,7 @@ export interface Rules {
    */
   'unocss/enforce-class-compile'?: Linter.RuleEntry<UnocssEnforceClassCompile>
   /**
-   * Order of UnoCSS utilities in class attribute
+   * Order of UnoCSS utilities in class and attributify attributes
    * @see https://unocss.dev/integrations/eslint#rules
    */
   'unocss/order'?: Linter.RuleEntry<UnocssOrder>
@@ -7543,6 +7553,11 @@ export interface Rules {
    */
   'yml/key-spacing'?: Linter.RuleEntry<YmlKeySpacing>
   /**
+   * enforce a maximum line length
+   * @see https://ota-meshi.github.io/eslint-plugin-yml/rules/max-len.html
+   */
+  'yml/max-len'?: Linter.RuleEntry<YmlMaxLen>
+  /**
    * disallow boolean mapping keys
    * @see https://ota-meshi.github.io/eslint-plugin-yml/rules/no-boolean-key.html
    */
@@ -7650,6 +7665,11 @@ type EslintCommunityEslintCommentsNoUse = []|[{
 type EslintCommunityEslintCommentsRequireDescription = []|[{
   additionalDirectives?: string[]
   ignore?: ("eslint" | "eslint-disable" | "eslint-disable-line" | "eslint-disable-next-line" | "eslint-enable" | "eslint-env" | "exported" | "global" | "globals")[]
+}]
+// ----- @typescript-eslint/adjacent-overload-signatures -----
+type TypescriptEslintAdjacentOverloadSignatures = []|[{
+  
+  ignoreAccessors?: boolean
 }]
 // ----- @typescript-eslint/array-type -----
 type TypescriptEslintArrayType = []|[{
@@ -8810,6 +8830,8 @@ type TypescriptEslintStrictBooleanExpressions = []|[{
   
   allowAny?: boolean
   
+  allowEnum?: boolean
+  
   allowNullableBoolean?: boolean
   
   allowNullableEnum?: boolean
@@ -9467,6 +9489,17 @@ type JsdocImplementsOnClasses = []|[{
     comment?: string
     context?: string
   })[]
+  
+  fix?: ("remove" | "type")
+}]
+// ----- jsdoc/imports-as-dependencies -----
+type JsdocImportsAsDependencies = []|[{
+  
+  dependencies?: boolean
+  
+  devDependencies?: boolean
+  
+  peerDependencies?: boolean
 }]
 // ----- jsdoc/informative-docs -----
 type JsdocInformativeDocs = []|[{
@@ -9690,6 +9723,13 @@ type JsdocRequireDescription = []|[{
   descriptionStyle?: ("body" | "tag" | "any")
   
   exemptedBy?: string[]
+  
+  publicOnly?: (boolean | {
+    ancestorsOnly?: boolean
+    cjs?: boolean
+    esm?: boolean
+    window?: boolean
+  })
 }]
 // ----- jsdoc/require-description-complete-sentence -----
 type JsdocRequireDescriptionCompleteSentence = []|[{
@@ -9830,6 +9870,8 @@ type JsdocRequireParam = []|[{
   unnamedRootBase?: string[]
   
   useDefaultObjectProperties?: boolean
+  
+  useObjectTypeForDestructuredRoots?: boolean
 }]
 // ----- jsdoc/require-param-description -----
 type JsdocRequireParamDescription = []|[{
@@ -9840,6 +9882,13 @@ type JsdocRequireParamDescription = []|[{
   })[]
   
   defaultDestructuredRootDescription?: string
+  
+  publicOnly?: (boolean | {
+    ancestorsOnly?: boolean
+    cjs?: boolean
+    esm?: boolean
+    window?: boolean
+  })
   
   setDefaultDestructuredRootDescription?: boolean
 }]
@@ -9919,6 +9968,13 @@ type JsdocRequireReturnsDescription = []|[{
     comment?: string
     context?: string
   })[]
+  
+  publicOnly?: (boolean | {
+    ancestorsOnly?: boolean
+    cjs?: boolean
+    esm?: boolean
+    window?: boolean
+  })
 }]
 // ----- jsdoc/require-returns-type -----
 type JsdocRequireReturnsType = []|[{
@@ -9952,6 +10008,13 @@ type JsdocRequireThrows = []|[{
   })[]
   
   exemptedBy?: string[]
+  
+  publicOnly?: (boolean | {
+    ancestorsOnly?: boolean
+    cjs?: boolean
+    esm?: boolean
+    window?: boolean
+  })
 }]
 // ----- jsdoc/require-yields -----
 type JsdocRequireYields = []|[{
@@ -11673,6 +11736,7 @@ type NodeNoUnsupportedFeaturesEsSyntax = []|[{
 type NodeNoUnsupportedFeaturesNodeBuiltins = []|[{
   version?: string
   allowExperimental?: boolean
+  allowUnflagged?: boolean
   ignores?: ("__filename" | "__dirname" | "require" | "require.cache" | "require.extensions" | "require.main" | "require.resolve" | "require.resolve.paths" | "module" | "module.children" | "module.exports" | "module.filename" | "module.id" | "module.isPreloading" | "module.loaded" | "module.parent" | "module.path" | "module.paths" | "module.require" | "exports" | "AbortController" | "AbortSignal" | "AbortSignal.abort" | "AbortSignal.timeout" | "AbortSignal.any" | "DOMException" | "QuotaExceededError" | "FormData" | "Headers" | "MessageEvent" | "Navigator" | "Request" | "Response" | "WebAssembly" | "Worker" | "WebSocket" | "fetch" | "global" | "queueMicrotask" | "navigator" | "navigator.hardwareConcurrency" | "navigator.language" | "navigator.languages" | "navigator.locks" | "navigator.locks.request" | "navigator.locks.query" | "navigator.platform" | "navigator.userAgent" | "structuredClone" | "localStorage" | "sessionStorage" | "Storage" | "Blob" | "new Buffer()" | "Buffer" | "Buffer.alloc" | "Buffer.allocUnsafe" | "Buffer.allocUnsafeSlow" | "Buffer.byteLength" | "Buffer.compare" | "Buffer.concat" | "Buffer.copyBytesFrom" | "Buffer.from" | "Buffer.isBuffer" | "Buffer.isEncoding" | "Buffer.stringLength" | "File" | "atob" | "btoa" | "console" | "console.profile" | "console.profileEnd" | "console.timeStamp" | "console.Console" | "console.assert" | "console.clear" | "console.count" | "console.countReset" | "console.debug" | "console.dir" | "console.dirxml" | "console.error" | "console.group" | "console.groupCollapsed" | "console.groupEnd" | "console.info" | "console.log" | "console.table" | "console.time" | "console.timeEnd" | "console.timeLog" | "console.trace" | "console.warn" | "crypto" | "crypto.subtle" | "crypto.subtle.decapsulateBits" | "crypto.subtle.decapsulateKey" | "crypto.subtle.decrypt" | "crypto.subtle.deriveBits" | "crypto.subtle.deriveKey" | "crypto.subtle.digest" | "crypto.subtle.encapsulateBits" | "crypto.subtle.encapsulateKey" | "crypto.subtle.encrypt" | "crypto.subtle.exportKey" | "crypto.subtle.generateKey" | "crypto.subtle.getPublicKey" | "crypto.subtle.importKey" | "crypto.subtle.sign" | "crypto.subtle.unwrapKey" | "crypto.subtle.verify" | "crypto.subtle.wrapKey" | "crypto.getRandomValues" | "crypto.randomUUID" | "Crypto" | "CryptoKey" | "SubtleCrypto" | "SubtleCrypto.supports" | "CloseEvent" | "CustomEvent" | "ErrorEvent" | "Event" | "EventSource" | "EventTarget" | "PerformanceEntry" | "PerformanceMark" | "PerformanceMeasure" | "PerformanceObserver" | "PerformanceObserverEntryList" | "PerformanceResourceTiming" | "performance" | "performance.clearMarks" | "performance.clearMeasures" | "performance.clearResourceTimings" | "performance.eventLoopUtilization" | "performance.getEntries" | "performance.getEntriesByName" | "performance.getEntriesByType" | "performance.mark" | "performance.markResourceTiming" | "performance.measure" | "performance.nodeTiming" | "performance.nodeTiming.bootstrapComplete" | "performance.nodeTiming.environment" | "performance.nodeTiming.idleTime" | "performance.nodeTiming.loopExit" | "performance.nodeTiming.loopStart" | "performance.nodeTiming.nodeStart" | "performance.nodeTiming.uvMetricsInfo" | "performance.nodeTiming.v8Start" | "performance.now" | "performance.onresourcetimingbufferfull" | "performance.setResourceTimingBufferSize" | "performance.timeOrigin" | "performance.timerify" | "performance.toJSON" | "process" | "process.allowedNodeEnvironmentFlags" | "process.availableMemory" | "process.arch" | "process.argv" | "process.argv0" | "process.channel" | "process.config" | "process.connected" | "process.debugPort" | "process.env" | "process.execArgv" | "process.execPath" | "process.execve" | "process.exitCode" | "process.features.cached_builtins" | "process.features.debug" | "process.features.inspector" | "process.features.ipv6" | "process.features.require_module" | "process.features.tls" | "process.features.tls_alpn" | "process.features.tls_ocsp" | "process.features.tls_sni" | "process.features.typescript" | "process.features.uv" | "process.finalization.register" | "process.finalization.registerBeforeExit" | "process.finalization.unregister" | "process.getBuiltinModule" | "process.mainModule" | "process.noDeprecation" | "process.permission" | "process.permission.drop" | "process.pid" | "process.platform" | "process.ppid" | "process.ref" | "process.release" | "process.report" | "process.report.excludeEnv" | "process.sourceMapsEnabled" | "process.stdin" | "process.stdin.isRaw" | "process.stdin.isTTY" | "process.stdin.setRawMode" | "process.stdout" | "process.stdout.clearLine" | "process.stdout.clearScreenDown" | "process.stdout.columns" | "process.stdout.cursorTo" | "process.stdout.getColorDepth" | "process.stdout.getWindowSize" | "process.stdout.hasColors" | "process.stdout.isTTY" | "process.stdout.moveCursor" | "process.stdout.rows" | "process.stderr" | "process.stderr.clearLine" | "process.stderr.clearScreenDown" | "process.stderr.columns" | "process.stderr.cursorTo" | "process.stderr.getColorDepth" | "process.stderr.getWindowSize" | "process.stderr.hasColors" | "process.stderr.isTTY" | "process.stderr.moveCursor" | "process.stderr.rows" | "process.threadCpuUsage" | "process.throwDeprecation" | "process.title" | "process.traceDeprecation" | "process.version" | "process.versions" | "process.abort" | "process.addUncaughtExceptionCaptureCallback" | "process.chdir" | "process.constrainedMemory" | "process.cpuUsage" | "process.cwd" | "process.disconnect" | "process.dlopen" | "process.emitWarning" | "process.exit" | "process.getActiveResourcesInfo" | "process.getegid" | "process.geteuid" | "process.getgid" | "process.getgroups" | "process.getuid" | "process.hasUncaughtExceptionCaptureCallback" | "process.hrtime" | "process.hrtime.bigint" | "process.initgroups" | "process.kill" | "process.loadEnvFile" | "process.memoryUsage" | "process.rss" | "process.nextTick" | "process.resourceUsage" | "process.send" | "process.setegid" | "process.seteuid" | "process.setgid" | "process.setgroups" | "process.setuid" | "process.setSourceMapsEnabled" | "process.setUncaughtExceptionCaptureCallback" | "process.umask" | "process.unref" | "process.uptime" | "ReadableStream" | "ReadableStream.from" | "ReadableStreamDefaultReader" | "ReadableStreamBYOBReader" | "ReadableStreamDefaultController" | "ReadableByteStreamController" | "ReadableStreamBYOBRequest" | "WritableStream" | "WritableStreamDefaultWriter" | "WritableStreamDefaultController" | "TransformStream" | "TransformStreamDefaultController" | "ByteLengthQueuingStrategy" | "CountQueuingStrategy" | "TextEncoderStream" | "TextDecoderStream" | "CompressionStream" | "DecompressionStream" | "setInterval" | "clearInterval" | "setTimeout" | "clearTimeout" | "setImmediate" | "clearImmediate" | "URL" | "URL.canParse" | "URL.createObjectURL" | "URL.revokeObjectURL" | "URLSearchParams" | "TextDecoder" | "TextEncoder" | "BroadcastChannel" | "MessageChannel" | "MessagePort" | "assert" | "assert.Assert" | "assert.assert" | "assert.deepEqual" | "assert.deepStrictEqual" | "assert.doesNotMatch" | "assert.doesNotReject" | "assert.doesNotThrow" | "assert.equal" | "assert.fail" | "assert.ifError" | "assert.match" | "assert.notDeepEqual" | "assert.notDeepStrictEqual" | "assert.notEqual" | "assert.notStrictEqual" | "assert.ok" | "assert.partialDeepStrictEqual" | "assert.rejects" | "assert.strictEqual" | "assert.throws" | "assert.CallTracker" | "assert.strict" | "assert.strict.Assert" | "assert.strict.assert" | "assert.strict.deepEqual" | "assert.strict.deepStrictEqual" | "assert.strict.doesNotMatch" | "assert.strict.doesNotReject" | "assert.strict.doesNotThrow" | "assert.strict.equal" | "assert.strict.fail" | "assert.strict.ifError" | "assert.strict.match" | "assert.strict.notDeepEqual" | "assert.strict.notDeepStrictEqual" | "assert.strict.notEqual" | "assert.strict.notStrictEqual" | "assert.strict.ok" | "assert.strict.partialDeepStrictEqual" | "assert.strict.rejects" | "assert.strict.strictEqual" | "assert.strict.throws" | "assert.strict.CallTracker" | "assert/strict" | "assert/strict.Assert" | "assert/strict.assert" | "assert/strict.deepEqual" | "assert/strict.deepStrictEqual" | "assert/strict.doesNotMatch" | "assert/strict.doesNotReject" | "assert/strict.doesNotThrow" | "assert/strict.equal" | "assert/strict.fail" | "assert/strict.ifError" | "assert/strict.match" | "assert/strict.notDeepEqual" | "assert/strict.notDeepStrictEqual" | "assert/strict.notEqual" | "assert/strict.notStrictEqual" | "assert/strict.ok" | "assert/strict.partialDeepStrictEqual" | "assert/strict.rejects" | "assert/strict.strictEqual" | "assert/strict.throws" | "assert/strict.CallTracker" | "async_hooks" | "async_hooks.createHook" | "async_hooks.executionAsyncResource" | "async_hooks.executionAsyncId" | "async_hooks.triggerAsyncId" | "async_hooks.AsyncLocalStorage" | "async_hooks.AsyncLocalStorage.bind" | "async_hooks.AsyncLocalStorage.snapshot" | "async_hooks.AsyncResource" | "async_hooks.AsyncResource.bind" | "bench" | "bench.after" | "bench.afterEach" | "bench.before" | "bench.beforeEach" | "bench.bench" | "bench.bench.only" | "bench.bench.skip" | "bench.createRunner" | "bench.describe" | "bench.only" | "bench.run" | "bench.runFile" | "bench.skip" | "bench.suite" | "bench/reporters" | "bench/reporters.json" | "bench/reporters.spec" | "buffer" | "buffer.constants" | "buffer.INSPECT_MAX_BYTES" | "buffer.kMaxLength" | "buffer.kStringMaxLength" | "buffer.atob" | "buffer.btoa" | "buffer.isAscii" | "buffer.isLatin1" | "buffer.isUtf8" | "buffer.resolveObjectURL" | "buffer.transcode" | "buffer.SlowBuffer" | "buffer.Blob" | "new buffer.Buffer()" | "buffer.Buffer" | "buffer.Buffer.alloc" | "buffer.Buffer.allocUnsafe" | "buffer.Buffer.allocUnsafeSlow" | "buffer.Buffer.byteLength" | "buffer.Buffer.compare" | "buffer.Buffer.concat" | "buffer.Buffer.copyBytesFrom" | "buffer.Buffer.from" | "buffer.Buffer.isBuffer" | "buffer.Buffer.isEncoding" | "buffer.Buffer.stringLength" | "buffer.File" | "child_process" | "child_process.exec" | "child_process.execFile" | "child_process.fork" | "child_process.spawn" | "child_process.execFileSync" | "child_process.execSync" | "child_process.spawnSync" | "child_process.ChildProcess" | "cluster" | "cluster.isMaster" | "cluster.isPrimary" | "cluster.isWorker" | "cluster.schedulingPolicy" | "cluster.settings" | "cluster.worker" | "cluster.workers" | "cluster.disconnect" | "cluster.fork" | "cluster.setupMaster" | "cluster.setupPrimary" | "cluster.Worker" | "crypto.constants" | "crypto.fips" | "crypto.webcrypto" | "crypto.webcrypto.subtle" | "crypto.webcrypto.subtle.decapsulateBits" | "crypto.webcrypto.subtle.decapsulateKey" | "crypto.webcrypto.subtle.decrypt" | "crypto.webcrypto.subtle.deriveBits" | "crypto.webcrypto.subtle.deriveKey" | "crypto.webcrypto.subtle.digest" | "crypto.webcrypto.subtle.encapsulateBits" | "crypto.webcrypto.subtle.encapsulateKey" | "crypto.webcrypto.subtle.encrypt" | "crypto.webcrypto.subtle.exportKey" | "crypto.webcrypto.subtle.generateKey" | "crypto.webcrypto.subtle.getPublicKey" | "crypto.webcrypto.subtle.importKey" | "crypto.webcrypto.subtle.sign" | "crypto.webcrypto.subtle.unwrapKey" | "crypto.webcrypto.subtle.verify" | "crypto.webcrypto.subtle.wrapKey" | "crypto.webcrypto.getRandomValues" | "crypto.webcrypto.randomUUID" | "crypto.argon2" | "crypto.argon2Sync" | "crypto.checkPrime" | "crypto.checkPrimeSync" | "crypto.createCipher" | "crypto.createCipheriv" | "crypto.createDecipher" | "crypto.createDecipheriv" | "crypto.createDiffieHellman" | "crypto.createDiffieHellmanGroup" | "crypto.createECDH" | "crypto.createHash" | "crypto.createHmac" | "crypto.createMac" | "crypto.createPrivateKey" | "crypto.createPublicKey" | "crypto.createSecretKey" | "crypto.createSign" | "crypto.createVerify" | "crypto.decapsulate" | "crypto.diffieHellman" | "crypto.encapsulate" | "crypto.generateKey" | "crypto.generateKeyPair" | "crypto.generateKeyPairSync" | "crypto.generateKeySync" | "crypto.generatePrime" | "crypto.generatePrimeSync" | "crypto.getCipherInfo" | "crypto.getCiphers" | "crypto.getCurves" | "crypto.getDiffieHellman" | "crypto.getFips" | "crypto.getHashes" | "crypto.getMacs" | "crypto.hash" | "crypto.hkdf" | "crypto.hkdfSync" | "crypto.parsePKCS12" | "crypto.pbkdf2" | "crypto.pbkdf2Sync" | "crypto.privateDecrypt" | "crypto.privateEncrypt" | "crypto.publicDecrypt" | "crypto.publicEncrypt" | "crypto.randomBytes" | "crypto.randomFillSync" | "crypto.randomFill" | "crypto.randomInt" | "crypto.randomUUIDv7" | "crypto.scrypt" | "crypto.scryptSync" | "crypto.secureHeapUsed" | "crypto.setEngine" | "crypto.setFips" | "crypto.sign" | "crypto.timingSafeEqual" | "crypto.verify" | "crypto.Certificate" | "crypto.Certificate.exportChallenge" | "crypto.Certificate.exportPublicKey" | "crypto.Certificate.verifySpkac" | "crypto.Cipher" | "crypto.Decipher" | "crypto.DiffieHellman" | "crypto.DiffieHellmanGroup" | "crypto.ECDH" | "crypto.ECDH.convertKey" | "crypto.Hash()" | "new crypto.Hash()" | "crypto.Hash" | "crypto.Hmac()" | "new crypto.Hmac()" | "crypto.Hmac" | "crypto.KeyObject" | "crypto.KeyObject.from" | "crypto.Sign" | "crypto.Verify" | "crypto.X509Certificate" | "dgram" | "dgram.createSocket" | "dgram.Socket" | "diagnostics_channel" | "diagnostics_channel.hasSubscribers" | "diagnostics_channel.channel" | "diagnostics_channel.subscribe" | "diagnostics_channel.unsubscribe" | "diagnostics_channel.tracingChannel" | "diagnostics_channel.boundedChannel" | "diagnostics_channel.Channel" | "diagnostics_channel.TracingChannel" | "diagnostics_channel.BoundedChannel" | "dns" | "dns.Resolver" | "dns.getServers" | "dns.lookup" | "dns.lookupService" | "dns.resolve" | "dns.resolve4" | "dns.resolve6" | "dns.resolveAny" | "dns.resolveCname" | "dns.resolveCaa" | "dns.resolveMx" | "dns.resolveNaptr" | "dns.resolveNs" | "dns.resolvePtr" | "dns.resolveSoa" | "dns.resolveSrv" | "dns.resolveTlsa" | "dns.resolveTxt" | "dns.reverse" | "dns.setDefaultResultOrder" | "dns.getDefaultResultOrder" | "dns.setServers" | "dns.promises" | "dns.promises.Resolver" | "dns.promises.cancel" | "dns.promises.getServers" | "dns.promises.lookup" | "dns.promises.lookupService" | "dns.promises.resolve" | "dns.promises.resolve4" | "dns.promises.resolve6" | "dns.promises.resolveAny" | "dns.promises.resolveCaa" | "dns.promises.resolveCname" | "dns.promises.resolveMx" | "dns.promises.resolveNaptr" | "dns.promises.resolveNs" | "dns.promises.resolvePtr" | "dns.promises.resolveSoa" | "dns.promises.resolveSrv" | "dns.promises.resolveTlsa" | "dns.promises.resolveTxt" | "dns.promises.reverse" | "dns.promises.setDefaultResultOrder" | "dns.promises.getDefaultResultOrder" | "dns.promises.setServers" | "dns/promises" | "dns/promises.Resolver" | "dns/promises.cancel" | "dns/promises.getServers" | "dns/promises.lookup" | "dns/promises.lookupService" | "dns/promises.resolve" | "dns/promises.resolve4" | "dns/promises.resolve6" | "dns/promises.resolveAny" | "dns/promises.resolveCaa" | "dns/promises.resolveCname" | "dns/promises.resolveMx" | "dns/promises.resolveNaptr" | "dns/promises.resolveNs" | "dns/promises.resolvePtr" | "dns/promises.resolveSoa" | "dns/promises.resolveSrv" | "dns/promises.resolveTlsa" | "dns/promises.resolveTxt" | "dns/promises.reverse" | "dns/promises.setDefaultResultOrder" | "dns/promises.getDefaultResultOrder" | "dns/promises.setServers" | "dtls" | "dtls.connect" | "dtls.createSecureContext" | "dtls.listen" | "domain" | "domain.create" | "domain.Domain" | "events" | "events.Event" | "events.EventTarget" | "events.CustomEvent" | "events.NodeEventTarget" | "events.EventEmitter" | "events.EventEmitter.defaultMaxListeners" | "events.EventEmitter.errorMonitor" | "events.EventEmitter.captureRejections" | "events.EventEmitter.captureRejectionSymbol" | "events.EventEmitter.getEventListeners" | "events.EventEmitter.getMaxListeners" | "events.EventEmitter.once" | "events.EventEmitter.listenerCount" | "events.EventEmitter.on" | "events.EventEmitter.setMaxListeners" | "events.EventEmitter.addAbortListener" | "events.EventEmitterAsyncResource" | "events.EventEmitterAsyncResource.defaultMaxListeners" | "events.EventEmitterAsyncResource.errorMonitor" | "events.EventEmitterAsyncResource.captureRejections" | "events.EventEmitterAsyncResource.captureRejectionSymbol" | "events.EventEmitterAsyncResource.getEventListeners" | "events.EventEmitterAsyncResource.getMaxListeners" | "events.EventEmitterAsyncResource.once" | "events.EventEmitterAsyncResource.listenerCount" | "events.EventEmitterAsyncResource.on" | "events.EventEmitterAsyncResource.setMaxListeners" | "events.EventEmitterAsyncResource.addAbortListener" | "events.defaultMaxListeners" | "events.errorMonitor" | "events.captureRejections" | "events.captureRejectionSymbol" | "events.getEventListeners" | "events.getMaxListeners" | "events.once" | "events.listenerCount" | "events.on" | "events.setMaxListeners" | "events.addAbortListener" | "ffi" | "ffi.DynamicLibrary" | "ffi.dlclose" | "ffi.dlopen" | "ffi.dlsym" | "ffi.exportArrayBuffer" | "ffi.exportArrayBufferView" | "ffi.exportBuffer" | "ffi.exportString" | "ffi.getCurrentEventLoop" | "ffi.getFloat32" | "ffi.getFloat64" | "ffi.getInt16" | "ffi.getInt32" | "ffi.getInt64" | "ffi.getInt8" | "ffi.getRawPointer" | "ffi.getUint16" | "ffi.getUint32" | "ffi.getUint64" | "ffi.getUint8" | "ffi.setFloat32" | "ffi.setFloat64" | "ffi.setInt16" | "ffi.setInt32" | "ffi.setInt64" | "ffi.setInt8" | "ffi.setUint16" | "ffi.setUint32" | "ffi.setUint64" | "ffi.setUint8" | "ffi.suffix" | "ffi.toArrayBuffer" | "ffi.toBuffer" | "ffi.toString" | "ffi.types" | "fs" | "fs.promises" | "fs.promises.FileHandle" | "fs.promises.access" | "fs.promises.appendFile" | "fs.promises.chmod" | "fs.promises.chown" | "fs.promises.constants" | "fs.promises.copyFile" | "fs.promises.cp" | "fs.promises.glob" | "fs.promises.lchmod" | "fs.promises.lchown" | "fs.promises.link" | "fs.promises.lstat" | "fs.promises.lutimes" | "fs.promises.mkdir" | "fs.promises.mkdtemp" | "fs.promises.mkdtempDisposable" | "fs.promises.open" | "fs.promises.opendir" | "fs.promises.readFile" | "fs.promises.readdir" | "fs.promises.readlink" | "fs.promises.realpath" | "fs.promises.rename" | "fs.promises.rm" | "fs.promises.rmdir" | "fs.promises.stat" | "fs.promises.statfs" | "fs.promises.symlink" | "fs.promises.truncate" | "fs.promises.unlink" | "fs.promises.utimes" | "fs.promises.watch" | "fs.promises.writeFile" | "fs.access" | "fs.appendFile" | "fs.chmod" | "fs.chown" | "fs.close" | "fs.copyFile" | "fs.cp" | "fs.createReadStream" | "fs.createWriteStream" | "fs.exists" | "fs.fchmod" | "fs.fchown" | "fs.fdatasync" | "fs.fstat" | "fs.fsync" | "fs.ftruncate" | "fs.futimes" | "fs.glob" | "fs.lchmod" | "fs.lchown" | "fs.link" | "fs.lstat" | "fs.lutimes" | "fs.mkdir" | "fs.mkdtemp" | "fs.native" | "fs.open" | "fs.openAsBlob" | "fs.opendir" | "fs.read" | "fs.readdir" | "fs.readFile" | "fs.readlink" | "fs.readv" | "fs.realpath" | "fs.realpath.native" | "fs.rename" | "fs.rm" | "fs.rmdir" | "fs.stat" | "fs.statfs" | "fs.symlink" | "fs.truncate" | "fs.unlink" | "fs.unwatchFile" | "fs.utimes" | "fs.watch" | "fs.watchFile" | "fs.write" | "fs.writeFile" | "fs.writev" | "fs.accessSync" | "fs.appendFileSync" | "fs.chmodSync" | "fs.chownSync" | "fs.closeSync" | "fs.copyFileSync" | "fs.cpSync" | "fs.existsSync" | "fs.fchmodSync" | "fs.fchownSync" | "fs.fdatasyncSync" | "fs.fstatSync" | "fs.fsyncSync" | "fs.ftruncateSync" | "fs.futimesSync" | "fs.globSync" | "fs.lchmodSync" | "fs.lchownSync" | "fs.linkSync" | "fs.lstatSync" | "fs.lutimesSync" | "fs.mkdirSync" | "fs.mkdtempSync" | "fs.mkdtempDisposableSync" | "fs.opendirSync" | "fs.openSync" | "fs.openAsBlobSync" | "fs.readdirSync" | "fs.readFileSync" | "fs.readlinkSync" | "fs.readSync" | "fs.readvSync" | "fs.realpathSync" | "fs.realpathSync.native" | "fs.renameSync" | "fs.rmdirSync" | "fs.rmSync" | "fs.statfsSync" | "fs.statSync" | "fs.symlinkSync" | "fs.truncateSync" | "fs.unlinkSync" | "fs.utimesSync" | "fs.writeFileSync" | "fs.writeSync" | "fs.writevSync" | "fs.constants" | "fs.F_OK" | "fs.R_OK" | "fs.W_OK" | "fs.X_OK" | "fs.Dir" | "fs.Dirent" | "fs.FSWatcher" | "fs.StatWatcher" | "fs.ReadStream" | "fs.Stats()" | "new fs.Stats()" | "fs.Stats" | "fs.StatFs" | "fs.WriteStream" | "fs.Utf8Stream" | "fs.common_objects" | "fs/promises" | "fs/promises.FileHandle" | "fs/promises.access" | "fs/promises.appendFile" | "fs/promises.chmod" | "fs/promises.chown" | "fs/promises.constants" | "fs/promises.copyFile" | "fs/promises.cp" | "fs/promises.glob" | "fs/promises.lchmod" | "fs/promises.lchown" | "fs/promises.link" | "fs/promises.lstat" | "fs/promises.lutimes" | "fs/promises.mkdir" | "fs/promises.mkdtemp" | "fs/promises.mkdtempDisposable" | "fs/promises.open" | "fs/promises.opendir" | "fs/promises.readFile" | "fs/promises.readdir" | "fs/promises.readlink" | "fs/promises.realpath" | "fs/promises.rename" | "fs/promises.rm" | "fs/promises.rmdir" | "fs/promises.stat" | "fs/promises.statfs" | "fs/promises.symlink" | "fs/promises.truncate" | "fs/promises.unlink" | "fs/promises.utimes" | "fs/promises.watch" | "fs/promises.writeFile" | "http2" | "http2.constants" | "http2.sensitiveHeaders" | "http2.createServer" | "http2.createSecureServer" | "http2.connect" | "http2.getDefaultSettings" | "http2.getPackedSettings" | "http2.getUnpackedSettings" | "http2.performServerHandshake" | "http2.Http2Session" | "http2.ServerHttp2Session" | "http2.ClientHttp2Session" | "http2.Http2Stream" | "http2.ClientHttp2Stream" | "http2.ServerHttp2Stream" | "http2.Http2Server" | "http2.Http2SecureServer" | "http2.Http2ServerRequest" | "http2.Http2ServerResponse" | "http" | "http.METHODS" | "http.STATUS_CODES" | "http.globalAgent" | "http.maxHeaderSize" | "http.createServer" | "http.get" | "http.request" | "http.validateHeaderName" | "http.validateHeaderValue" | "http.isValidHeaderName" | "http.isValidHeaderValue" | "http.websocketMask" | "http.websocketUnmask" | "http.setMaxIdleHTTPParsers" | "http.setGlobalProxyFromEnv" | "http.Agent()" | "http.Agent" | "http.ClientRequest()" | "http.ClientRequest" | "http.Server()" | "http.Server" | "http.ServerResponse()" | "http.ServerResponse" | "http.IncomingMessage()" | "http.IncomingMessage" | "http.OutgoingMessage()" | "http.OutgoingMessage" | "http.WebSocket()" | "http.WebSocket" | "_http_agent" | "_http_client" | "_http_common" | "_http_incoming" | "_http_outgoing" | "_http_server" | "https" | "https.globalAgent" | "https.createServer" | "https.get" | "https.request" | "https.Agent" | "https.Server" | "inspector" | "inspector.Session" | "inspector.DOMStorage.domStorageItemAdded" | "inspector.DOMStorage.domStorageItemRemoved" | "inspector.DOMStorage.domStorageItemUpdated" | "inspector.DOMStorage.domStorageItemsCleared" | "inspector.DOMStorage.registerStorage" | "inspector.Network.dataReceived" | "inspector.Network.dataSent" | "inspector.Network.loadingFailed" | "inspector.Network.loadingFinished" | "inspector.Network.requestWillBeSent" | "inspector.Network.responseReceived" | "inspector.Network.webSocketCreated" | "inspector.Network.webSocketHandshakeResponseReceived" | "inspector.Network.webSocketClosed" | "inspector.NetworkResources.put" | "inspector.console" | "inspector.close" | "inspector.open" | "inspector.url" | "inspector.waitForDebugger" | "inspector/promises" | "inspector/promises.Session" | "inspector/promises.DOMStorage.domStorageItemAdded" | "inspector/promises.DOMStorage.domStorageItemRemoved" | "inspector/promises.DOMStorage.domStorageItemUpdated" | "inspector/promises.DOMStorage.domStorageItemsCleared" | "inspector/promises.DOMStorage.registerStorage" | "inspector/promises.Network.dataReceived" | "inspector/promises.Network.dataSent" | "inspector/promises.Network.loadingFailed" | "inspector/promises.Network.loadingFinished" | "inspector/promises.Network.requestWillBeSent" | "inspector/promises.Network.responseReceived" | "inspector/promises.Network.webSocketCreated" | "inspector/promises.Network.webSocketHandshakeResponseReceived" | "inspector/promises.Network.webSocketClosed" | "inspector/promises.NetworkResources.put" | "inspector/promises.console" | "inspector/promises.close" | "inspector/promises.open" | "inspector/promises.url" | "inspector/promises.waitForDebugger" | "module._debug" | "module.builtinModules" | "module.constants.compileCacheStatus" | "module.createRequire" | "module.createRequireFromPath" | "module.enableCompileCache" | "module.findPackageJSON" | "module.flushCompileCache" | "module.getCompileCacheDir" | "module.getSourceMapsSupport" | "module.isBuiltin" | "module.registerHooks" | "module.register" | "module.setSourceMapsSupport" | "module.stripTypeScriptTypes" | "module.syncBuiltinESMExports" | "module.findSourceMap" | "module.SourceMap" | "module.Module._debug" | "module.Module.builtinModules" | "module.Module.createRequire" | "module.Module.createRequireFromPath" | "module.Module.enableCompileCache" | "module.Module.findPackageJSON" | "module.Module.flushCompileCache" | "module.Module.getCompileCacheDir" | "module.Module.getSourceMapsSupport" | "module.Module.isBuiltin" | "module.Module.registerHooks" | "module.Module.register" | "module.Module.setSourceMapsSupport" | "module.Module.stripTypeScriptTypes" | "module.Module.syncBuiltinESMExports" | "module.Module.findSourceMap" | "module.Module.SourceMap" | "net" | "net.connect" | "net.createConnection" | "net.createServer" | "net.getDefaultAutoSelectFamily" | "net.setDefaultAutoSelectFamily" | "net.getDefaultAutoSelectFamilyAttemptTimeout" | "net.setDefaultAutoSelectFamilyAttemptTimeout" | "net.isIP" | "net.isIPv4" | "net.isIPv6" | "net.BoundSocket" | "net.BlockList" | "net.BlockList.isBlockList" | "net.BlockList.PRIVATE_RANGES" | "net.SocketAddress" | "net.SocketAddress.parse" | "net.Server" | "net.Socket" | "os" | "os.EOL" | "os.constants" | "os.constants.priority" | "os.devNull" | "os.availableParallelism" | "os.arch" | "os.cpus" | "os.endianness" | "os.freemem" | "os.getPriority" | "os.homedir" | "os.hostname" | "os.loadavg" | "os.machine" | "os.networkInterfaces" | "os.platform" | "os.release" | "os.setPriority" | "os.tmpdir" | "os.totalmem" | "os.type" | "os.uptime" | "os.userInfo" | "os.version" | "path" | "path.posix" | "path.posix.delimiter" | "path.posix.sep" | "path.posix.basename" | "path.posix.dirname" | "path.posix.extname" | "path.posix.format" | "path.posix.matchesGlob" | "path.posix.isAbsolute" | "path.posix.join" | "path.posix.normalize" | "path.posix.parse" | "path.posix.relative" | "path.posix.resolve" | "path.posix.toNamespacedPath" | "path.win32" | "path.win32.delimiter" | "path.win32.sep" | "path.win32.basename" | "path.win32.dirname" | "path.win32.extname" | "path.win32.format" | "path.win32.matchesGlob" | "path.win32.isAbsolute" | "path.win32.join" | "path.win32.normalize" | "path.win32.parse" | "path.win32.relative" | "path.win32.resolve" | "path.win32.toNamespacedPath" | "path.delimiter" | "path.sep" | "path.basename" | "path.dirname" | "path.extname" | "path.format" | "path.matchesGlob" | "path.isAbsolute" | "path.join" | "path.normalize" | "path.parse" | "path.relative" | "path.resolve" | "path.toNamespacedPath" | "path/posix" | "path/posix.delimiter" | "path/posix.sep" | "path/posix.basename" | "path/posix.dirname" | "path/posix.extname" | "path/posix.format" | "path/posix.matchesGlob" | "path/posix.isAbsolute" | "path/posix.join" | "path/posix.normalize" | "path/posix.parse" | "path/posix.relative" | "path/posix.resolve" | "path/posix.toNamespacedPath" | "path/win32" | "path/win32.delimiter" | "path/win32.sep" | "path/win32.basename" | "path/win32.dirname" | "path/win32.extname" | "path/win32.format" | "path/win32.matchesGlob" | "path/win32.isAbsolute" | "path/win32.join" | "path/win32.normalize" | "path/win32.parse" | "path/win32.relative" | "path/win32.resolve" | "path/win32.toNamespacedPath" | "perf_hooks" | "perf_hooks.performance" | "perf_hooks.performance.clearMarks" | "perf_hooks.performance.clearMeasures" | "perf_hooks.performance.clearResourceTimings" | "perf_hooks.performance.eventLoopUtilization" | "perf_hooks.performance.getEntries" | "perf_hooks.performance.getEntriesByName" | "perf_hooks.performance.getEntriesByType" | "perf_hooks.performance.mark" | "perf_hooks.performance.markResourceTiming" | "perf_hooks.performance.measure" | "perf_hooks.performance.nodeTiming" | "perf_hooks.performance.nodeTiming.bootstrapComplete" | "perf_hooks.performance.nodeTiming.environment" | "perf_hooks.performance.nodeTiming.idleTime" | "perf_hooks.performance.nodeTiming.loopExit" | "perf_hooks.performance.nodeTiming.loopStart" | "perf_hooks.performance.nodeTiming.nodeStart" | "perf_hooks.performance.nodeTiming.uvMetricsInfo" | "perf_hooks.performance.nodeTiming.v8Start" | "perf_hooks.performance.now" | "perf_hooks.performance.onresourcetimingbufferfull" | "perf_hooks.performance.setResourceTimingBufferSize" | "perf_hooks.performance.timeOrigin" | "perf_hooks.performance.timerify" | "perf_hooks.performance.toJSON" | "perf_hooks.createHistogram" | "perf_hooks.createSlidingWindowHistogram" | "perf_hooks.eventLoopUtilization" | "perf_hooks.importHistogram" | "perf_hooks.timerify" | "perf_hooks.monitorEventLoopDelay" | "perf_hooks.PerformanceEntry" | "perf_hooks.PerformanceMark" | "perf_hooks.PerformanceMeasure" | "perf_hooks.PerformanceNodeEntry" | "perf_hooks.PerformanceNodeTiming" | "perf_hooks.PerformanceResourceTiming" | "perf_hooks.PerformanceObserver" | "perf_hooks.PerformanceObserverEntryList" | "perf_hooks.Histogram" | "perf_hooks.IntervalHistogram" | "perf_hooks.RecordableHistogram" | "punycode" | "punycode.ucs2" | "punycode.version" | "punycode.decode" | "punycode.encode" | "punycode.toASCII" | "punycode.toUnicode" | "querystring" | "querystring.decode" | "querystring.encode" | "querystring.escape" | "querystring.parse" | "querystring.stringify" | "querystring.unescape" | "readline" | "readline.promises" | "readline.promises.createInterface" | "readline.promises.Interface" | "readline.promises.Readline" | "readline.clearLine" | "readline.clearScreenDown" | "readline.createInterface" | "readline.cursorTo" | "readline.moveCursor" | "readline.Interface" | "readline.emitKeypressEvents" | "readline.InterfaceConstructor" | "readline/promises" | "readline/promises.createInterface" | "readline/promises.Interface" | "readline/promises.Readline" | "repl" | "repl.start" | "repl.writer" | "repl.REPLServer()" | "repl.REPLServer" | "repl.REPL_MODE_MAGIC" | "repl.REPL_MODE_SLOPPY" | "repl.REPL_MODE_STRICT" | "repl.Recoverable()" | "repl.Recoverable" | "repl.builtinModules" | "sea" | "sea.isSea" | "sea.getAsset" | "sea.getAssetAsBlob" | "sea.getAssetKeys" | "sea.getRawAsset" | "sea.sea.isSea" | "sea.sea.getAsset" | "sea.sea.getAssetAsBlob" | "sea.sea.getAssetKeys" | "sea.sea.getRawAsset" | "stream" | "stream.promises" | "stream.promises.pipeline" | "stream.promises.finished" | "stream.finished" | "stream.pipeline" | "stream.compose" | "stream.duplexPair" | "stream.Readable" | "stream.Readable.from" | "stream.Readable.isDisturbed" | "stream.Readable.fromWeb" | "stream.Readable.toWeb" | "stream.Writable" | "stream.Writable.fromWeb" | "stream.Writable.toWeb" | "stream.Duplex" | "stream.Duplex.from" | "stream.Duplex.fromWeb" | "stream.Duplex.toWeb" | "stream.Transform" | "stream.isErrored" | "stream.isReadable" | "stream.addAbortSignal" | "stream.getDefaultHighWaterMark" | "stream.setDefaultHighWaterMark" | "stream/promises.pipeline" | "stream/promises.finished" | "stream/web" | "stream/web.ReadableStream" | "stream/web.ReadableStream.from" | "stream/web.ReadableStreamDefaultReader" | "stream/web.ReadableStreamBYOBReader" | "stream/web.ReadableStreamDefaultController" | "stream/web.ReadableByteStreamController" | "stream/web.ReadableStreamBYOBRequest" | "stream/web.ReadableStreamTee" | "stream/web.WritableStream" | "stream/web.WritableStreamDefaultWriter" | "stream/web.WritableStreamDefaultController" | "stream/web.TransformStream" | "stream/web.TransformStreamDefaultController" | "stream/web.ByteLengthQueuingStrategy" | "stream/web.CountQueuingStrategy" | "stream/web.TextEncoderStream" | "stream/web.TextDecoderStream" | "stream/web.CompressionStream" | "stream/web.DecompressionStream" | "stream/consumers" | "stream/consumers.arrayBuffer" | "stream/consumers.blob" | "stream/consumers.buffer" | "stream/consumers.bytes" | "stream/consumers.json" | "stream/consumers.text" | "stream/iter" | "stream/iter.array" | "stream/iter.arrayBuffer" | "stream/iter.arrayBufferSync" | "stream/iter.arraySync" | "stream/iter.broadcast" | "stream/iter.broadcastProtocol" | "stream/iter.bytes" | "stream/iter.bytesSync" | "stream/iter.drainableProtocol" | "stream/iter.dump" | "stream/iter.dumpSync" | "stream/iter.duplex" | "stream/iter.from" | "stream/iter.fromSync" | "stream/iter.merge" | "stream/iter.ondrain" | "stream/iter.pipeTo" | "stream/iter.pipeToSync" | "stream/iter.pull" | "stream/iter.pullSync" | "stream/iter.push" | "stream/iter.share" | "stream/iter.shareProtocol" | "stream/iter.shareSync" | "stream/iter.shareSyncProtocol" | "stream/iter.tap" | "stream/iter.tapSync" | "stream/iter.text" | "stream/iter.textSync" | "stream/iter.toAsyncStreamable" | "stream/iter.toStreamable" | "stream/iter.fromReadable" | "stream/iter.fromWritable" | "stream/iter.toReadable" | "stream/iter.toReadableSync" | "stream/iter.toWritable" | "stream/iter.Broadcast" | "stream/iter.Broadcast.from" | "stream/iter.Share" | "stream/iter.Share.from" | "stream/iter.Stream" | "stream/iter.Stream.array" | "stream/iter.Stream.arrayBuffer" | "stream/iter.Stream.arrayBufferSync" | "stream/iter.Stream.arraySync" | "stream/iter.Stream.broadcast" | "stream/iter.Stream.broadcastProtocol" | "stream/iter.Stream.bytes" | "stream/iter.Stream.bytesSync" | "stream/iter.Stream.drainableProtocol" | "stream/iter.Stream.dump" | "stream/iter.Stream.dumpSync" | "stream/iter.Stream.duplex" | "stream/iter.Stream.from" | "stream/iter.Stream.fromSync" | "stream/iter.Stream.merge" | "stream/iter.Stream.ondrain" | "stream/iter.Stream.pipeTo" | "stream/iter.Stream.pipeToSync" | "stream/iter.Stream.pull" | "stream/iter.Stream.pullSync" | "stream/iter.Stream.push" | "stream/iter.Stream.share" | "stream/iter.Stream.shareProtocol" | "stream/iter.Stream.shareSync" | "stream/iter.Stream.shareSyncProtocol" | "stream/iter.Stream.tap" | "stream/iter.Stream.tapSync" | "stream/iter.Stream.text" | "stream/iter.Stream.textSync" | "stream/iter.Stream.toAsyncStreamable" | "stream/iter.Stream.toStreamable" | "stream/iter.SyncShare" | "stream/iter.SyncShare.fromSync" | "_stream_duplex" | "_stream_passthrough" | "_stream_readable" | "_stream_transform" | "_stream_wrap" | "_stream_writable" | "string_decoder" | "string_decoder.StringDecoder" | "sqlite" | "sqlite.constants" | "sqlite.constants.SQLITE_CHANGESET_OMIT" | "sqlite.constants.SQLITE_CHANGESET_REPLACE" | "sqlite.constants.SQLITE_CHANGESET_ABORT" | "sqlite.backup" | "sqlite.Database" | "sqlite.DatabaseSync" | "sqlite.Session" | "sqlite.Statement" | "sqlite.StatementSync" | "sqlite.SQLITE_CHANGESET_OMIT" | "sqlite.SQLITE_CHANGESET_REPLACE" | "sqlite.SQLITE_CHANGESET_ABORT" | "test" | "test.after" | "test.afterEach" | "test.assert" | "test.assert.register" | "test.before" | "test.beforeEach" | "test.describe" | "test.describe.only" | "test.describe.skip" | "test.describe.todo" | "test.getTestContext" | "test.it" | "test.it.only" | "test.it.skip" | "test.it.todo" | "test.mock" | "test.mock.fn" | "test.mock.getter" | "test.mock.method" | "test.mock.module" | "test.mock.property" | "test.mock.reset" | "test.mock.restoreAll" | "test.mock.setter" | "test.mock.timers" | "test.mock.timers.enable" | "test.mock.timers.reset" | "test.mock.timers.tick" | "test.only" | "test.run" | "test.snapshot" | "test.snapshot.setDefaultSnapshotSerializers" | "test.snapshot.setResolveSnapshotPath" | "test.skip" | "test.suite" | "test.test" | "test.test.only" | "test.test.skip" | "test.test.todo" | "test.todo" | "timers" | "timers.Immediate" | "timers.Timeout" | "timers.setImmediate" | "timers.clearImmediate" | "timers.setInterval" | "timers.clearInterval" | "timers.setTimeout" | "timers.clearTimeout" | "timers.promises" | "timers.promises.setTimeout" | "timers.promises.setImmediate" | "timers.promises.setInterval" | "timers.promises.scheduler.wait" | "timers.promises.scheduler.yield" | "timers/promises" | "timers/promises.setTimeout" | "timers/promises.setImmediate" | "timers/promises.setInterval" | "timers/promises.scheduler.wait" | "timers/promises.scheduler.yield" | "tls" | "tls.checkServerIdentity" | "tls.connect" | "tls.createSecureContext" | "tls.createSecurePair" | "tls.createServer" | "tls.CryptoStream" | "tls.DEFAULT_CIPHERS" | "tls.DEFAULT_ECDH_CURVE" | "tls.DEFAULT_MAX_VERSION" | "tls.DEFAULT_MIN_VERSION" | "tls.getCertificateCompressionAlgorithms" | "tls.getCACertificates" | "tls.getCiphers" | "tls.rootCertificates" | "tls.SecureContext" | "tls.SecurePair" | "tls.Server" | "tls.setDefaultCACertificates" | "tls.TLSSocket" | "_tls_common" | "_tls_wrap" | "trace_events" | "trace_events.createTracing" | "trace_events.getEnabledCategories" | "tty" | "tty.isatty" | "tty.ReadStream" | "tty.WriteStream" | "url" | "url.domainToASCII" | "url.domainToUnicode" | "url.fileURLToPath" | "url.format" | "url.pathToFileURL" | "url.urlToHttpOptions" | "url.URL" | "url.URL.canParse" | "url.URL.createObjectURL" | "url.URL.revokeObjectURL" | "url.URLPattern" | "url.URLSearchParams" | "url.Url" | "util.promisify" | "util.promisify.custom" | "util.callbackify" | "util.convertProcessSignalToExitCode" | "util.debounce" | "util.debuglog" | "util.debug" | "util.deprecate" | "util.diff" | "util.format" | "util.formatWithOptions" | "util.getCallSite" | "util.getCallSites" | "util.getSystemErrorName" | "util.getSystemErrorMap" | "util.getSystemErrorMessage" | "util.inherits" | "util.inspect" | "util.inspect.custom" | "util.inspect.defaultOptions" | "util.inspect.replDefaults" | "util.isDeepStrictEqual" | "util.isPartialDeepStrictEqual" | "util.markPromiseAsHandled" | "util.parseArgs" | "util.parseEnv" | "util.setTraceSigInt" | "util.stripVTControlCharacters" | "util.styleText" | "util.throttle" | "util.toUSVString" | "util.transferableAbortController" | "util.transferableAbortSignal" | "util.aborted" | "util.MIMEType" | "util.MIMEType.parse" | "util.MIMEParams" | "util.TextDecoder" | "util.TextEncoder" | "util.types" | "util.types.isExternal" | "util.types.isDate" | "util.types.isArgumentsObject" | "util.types.isBigIntObject" | "util.types.isBooleanObject" | "util.types.isNumberObject" | "util.types.isStringObject" | "util.types.isSymbolObject" | "util.types.isNativeError" | "util.types.isRegExp" | "util.types.isAsyncFunction" | "util.types.isGeneratorFunction" | "util.types.isGeneratorObject" | "util.types.isPromise" | "util.types.isMap" | "util.types.isSet" | "util.types.isMapIterator" | "util.types.isSetIterator" | "util.types.isWeakMap" | "util.types.isWeakSet" | "util.types.isArrayBuffer" | "util.types.isDataView" | "util.types.isSharedArrayBuffer" | "util.types.isProxy" | "util.types.isModuleNamespaceObject" | "util.types.isAnyArrayBuffer" | "util.types.isBoxedPrimitive" | "util.types.isArrayBufferView" | "util.types.isTypedArray" | "util.types.isUint8Array" | "util.types.isUint8ClampedArray" | "util.types.isUint16Array" | "util.types.isUint32Array" | "util.types.isInt8Array" | "util.types.isInt16Array" | "util.types.isInt32Array" | "util.types.isFloat16Array" | "util.types.isFloat32Array" | "util.types.isFloat64Array" | "util.types.isBigInt64Array" | "util.types.isBigUint64Array" | "util.types.isKeyObject" | "util.types.isCryptoKey" | "util.types.isWebAssemblyCompiledModule" | "util._extend" | "util.isArray" | "util.isBoolean" | "util.isBuffer" | "util.isDate" | "util.isError" | "util.isFunction" | "util.isNull" | "util.isNullOrUndefined" | "util.isNumber" | "util.isObject" | "util.isPrimitive" | "util.isRegExp" | "util.isString" | "util.isSymbol" | "util.isUndefined" | "util.log" | "util" | "util/types" | "util/types.isExternal" | "util/types.isDate" | "util/types.isArgumentsObject" | "util/types.isBigIntObject" | "util/types.isBooleanObject" | "util/types.isNumberObject" | "util/types.isStringObject" | "util/types.isSymbolObject" | "util/types.isNativeError" | "util/types.isRegExp" | "util/types.isAsyncFunction" | "util/types.isGeneratorFunction" | "util/types.isGeneratorObject" | "util/types.isPromise" | "util/types.isMap" | "util/types.isSet" | "util/types.isMapIterator" | "util/types.isSetIterator" | "util/types.isWeakMap" | "util/types.isWeakSet" | "util/types.isArrayBuffer" | "util/types.isDataView" | "util/types.isSharedArrayBuffer" | "util/types.isProxy" | "util/types.isModuleNamespaceObject" | "util/types.isAnyArrayBuffer" | "util/types.isBoxedPrimitive" | "util/types.isArrayBufferView" | "util/types.isTypedArray" | "util/types.isUint8Array" | "util/types.isUint8ClampedArray" | "util/types.isUint16Array" | "util/types.isUint32Array" | "util/types.isInt8Array" | "util/types.isInt16Array" | "util/types.isInt32Array" | "util/types.isFloat16Array" | "util/types.isFloat32Array" | "util/types.isFloat64Array" | "util/types.isBigInt64Array" | "util/types.isBigUint64Array" | "util/types.isKeyObject" | "util/types.isCryptoKey" | "util/types.isWebAssemblyCompiledModule" | "v8" | "v8.serialize" | "v8.deserialize" | "v8.Serializer" | "v8.Deserializer" | "v8.DefaultSerializer" | "v8.DefaultDeserializer" | "v8.promiseHooks" | "v8.promiseHooks.onInit" | "v8.promiseHooks.onSettled" | "v8.promiseHooks.onBefore" | "v8.promiseHooks.onAfter" | "v8.promiseHooks.createHook" | "v8.startupSnapshot" | "v8.startupSnapshot.addSerializeCallback" | "v8.startupSnapshot.addDeserializeCallback" | "v8.startupSnapshot.setDeserializeMainFunction" | "v8.startupSnapshot.isBuildingSnapshot" | "v8.cachedDataVersionTag" | "v8.getHeapCodeStatistics" | "v8.getHeapSnapshot" | "v8.getHeapSpaceStatistics" | "v8.getHeapStatistics" | "v8.isStringOneByteRepresentation" | "v8.queryObjects" | "v8.setFlagsFromString" | "v8.stopCoverage" | "v8.takeCoverage" | "v8.writeHeapSnapshot" | "v8.setHeapSnapshotNearHeapLimit" | "v8.setHeapProfileNearHeapLimit" | "v8.GCProfiler" | "v8.startCpuProfile" | "v8.startHeapProfile" | "vfs" | "vfs.ComposableProvider" | "vfs.create" | "vfs.MemoryProvider" | "vfs.registerProvider" | "vfs.RealFSProvider" | "vfs.vfsBase" | "vfs.VirtualFileSystem" | "vfs.VirtualProvider" | "vfs.ZipProvider" | "vm.constants" | "vm.compileFunction" | "vm.createContext" | "vm.isContext" | "vm.measureMemory" | "vm.runInContext" | "vm.runInNewContext" | "vm.runInThisContext" | "vm.Script" | "vm.Module" | "vm.SourceTextModule" | "vm.SyntheticModule" | "vm" | "wasi.WASI" | "wasi" | "worker_threads" | "worker_threads.parentPort" | "worker_threads.resourceLimits" | "worker_threads.SHARE_ENV" | "worker_threads.threadId" | "worker_threads.threadName" | "worker_threads.workerData" | "worker_threads.getEnvironmentData" | "worker_threads.getHeapStatistics" | "worker_threads.markAsUncloneable" | "worker_threads.markAsUntransferable" | "worker_threads.isInternalThread" | "worker_threads.isMainThread" | "worker_threads.isMarkedAsUntransferable" | "worker_threads.locks" | "worker_threads.locks.request" | "worker_threads.locks.query" | "worker_threads.moveMessagePortToContext" | "worker_threads.postMessageToThread" | "worker_threads.receiveMessageOnPort" | "worker_threads.setEnvironmentData" | "worker_threads.BroadcastChannel" | "worker_threads.MessageChannel" | "worker_threads.MessagePort" | "worker_threads.Worker" | "zlib.brotliCompress" | "zlib.brotliCompressSync" | "zlib.brotliDecompress" | "zlib.brotliDecompressSync" | "zlib.constants" | "zlib.constants.ZSTD_e_continue" | "zlib.constants.ZSTD_e_flush" | "zlib.constants.ZSTD_e_end" | "zlib.constants.ZSTD_fast" | "zlib.constants.ZSTD_dfast" | "zlib.constants.ZSTD_greedy" | "zlib.constants.ZSTD_lazy" | "zlib.constants.ZSTD_lazy2" | "zlib.constants.ZSTD_btlazy2" | "zlib.constants.ZSTD_btopt" | "zlib.constants.ZSTD_btultra" | "zlib.constants.ZSTD_btultra2" | "zlib.constants.ZSTD_c_compressionLevel" | "zlib.constants.ZSTD_c_windowLog" | "zlib.constants.ZSTD_c_hashLog" | "zlib.constants.ZSTD_c_chainLog" | "zlib.constants.ZSTD_c_searchLog" | "zlib.constants.ZSTD_c_minMatch" | "zlib.constants.ZSTD_c_targetLength" | "zlib.constants.ZSTD_c_strategy" | "zlib.constants.ZSTD_c_enableLongDistanceMatching" | "zlib.constants.ZSTD_c_ldmHashLog" | "zlib.constants.ZSTD_c_ldmMinMatch" | "zlib.constants.ZSTD_c_ldmBucketSizeLog" | "zlib.constants.ZSTD_c_ldmHashRateLog" | "zlib.constants.ZSTD_c_contentSizeFlag" | "zlib.constants.ZSTD_c_checksumFlag" | "zlib.constants.ZSTD_c_dictIDFlag" | "zlib.constants.ZSTD_c_nbWorkers" | "zlib.constants.ZSTD_c_jobSize" | "zlib.constants.ZSTD_c_overlapLog" | "zlib.constants.ZSTD_d_windowLogMax" | "zlib.constants.ZSTD_CLEVEL_DEFAULT" | "zlib.constants.ZSTD_error_no_error" | "zlib.constants.ZSTD_error_GENERIC" | "zlib.constants.ZSTD_error_prefix_unknown" | "zlib.constants.ZSTD_error_version_unsupported" | "zlib.constants.ZSTD_error_frameParameter_unsupported" | "zlib.constants.ZSTD_error_frameParameter_windowTooLarge" | "zlib.constants.ZSTD_error_corruption_detected" | "zlib.constants.ZSTD_error_checksum_wrong" | "zlib.constants.ZSTD_error_literals_headerWrong" | "zlib.constants.ZSTD_error_dictionary_corrupted" | "zlib.constants.ZSTD_error_dictionary_wrong" | "zlib.constants.ZSTD_error_dictionaryCreation_failed" | "zlib.constants.ZSTD_error_parameter_unsupported" | "zlib.constants.ZSTD_error_parameter_combination_unsupported" | "zlib.constants.ZSTD_error_parameter_outOfBound" | "zlib.constants.ZSTD_error_tableLog_tooLarge" | "zlib.constants.ZSTD_error_maxSymbolValue_tooLarge" | "zlib.constants.ZSTD_error_maxSymbolValue_tooSmall" | "zlib.constants.ZSTD_error_stabilityCondition_notRespected" | "zlib.constants.ZSTD_error_stage_wrong" | "zlib.constants.ZSTD_error_init_missing" | "zlib.constants.ZSTD_error_memory_allocation" | "zlib.constants.ZSTD_error_workSpace_tooSmall" | "zlib.constants.ZSTD_error_dstSize_tooSmall" | "zlib.constants.ZSTD_error_srcSize_wrong" | "zlib.constants.ZSTD_error_dstBuffer_null" | "zlib.constants.ZSTD_error_noForwardProgress_destFull" | "zlib.constants.ZSTD_error_noForwardProgress_inputEmpty" | "zlib.crc32" | "zlib.createBrotliCompress" | "zlib.createBrotliDecompress" | "zlib.createDeflate" | "zlib.createDeflateRaw" | "zlib.createGunzip" | "zlib.createGzip" | "zlib.createInflate" | "zlib.createInflateRaw" | "zlib.createUnzip" | "zlib.createZstdCompress" | "zlib.createZstdDecompress" | "zlib.deflate" | "zlib.deflateRaw" | "zlib.deflateRawSync" | "zlib.deflateSync" | "zlib.gunzip" | "zlib.gunzipSync" | "zlib.gzip" | "zlib.gzipSync" | "zlib.inflate" | "zlib.inflateRaw" | "zlib.inflateRawSync" | "zlib.inflateSync" | "zlib.unzip" | "zlib.unzipSync" | "zlib.zstdCompress" | "zlib.zstdCompressSync" | "zlib.zstdDecompress" | "zlib.zstdDecompressSync" | "zlib.createZipArchive" | "zlib.createZipArchiveSync" | "zlib.getMaxZipContentSize" | "zlib.setMaxZipContentSize" | "zlib.zipFiles" | "zlib.BrotliCompress()" | "zlib.BrotliCompress" | "zlib.BrotliDecompress()" | "zlib.BrotliDecompress" | "zlib.Deflate()" | "zlib.Deflate" | "zlib.DeflateRaw()" | "zlib.DeflateRaw" | "zlib.Gunzip()" | "zlib.Gunzip" | "zlib.Gzip()" | "zlib.Gzip" | "zlib.Inflate()" | "zlib.Inflate" | "zlib.InflateRaw()" | "zlib.InflateRaw" | "zlib.Unzip()" | "zlib.Unzip" | "zlib.ZstdCompress" | "zlib.ZstdDecompress" | "zlib.ZstdOptions" | "zlib.ZipBuffer" | "zlib.ZipEntry" | "zlib.ZipEntry.create" | "zlib.ZipEntry.createStream" | "zlib.ZipEntry.createSymlink" | "zlib.ZipEntry.createSync" | "zlib.ZipEntry.read" | "zlib.ZipFile" | "zlib.ZipFile.open" | "zlib.ZipFile.openSync" | "zlib" | "zlib/iter" | "zlib/iter.compressBrotli" | "zlib/iter.compressBrotliSync" | "zlib/iter.compressDeflate" | "zlib/iter.compressDeflateSync" | "zlib/iter.compressGzip" | "zlib/iter.compressGzipSync" | "zlib/iter.compressZstd" | "zlib/iter.compressZstdSync" | "zlib/iter.decompressBrotli" | "zlib/iter.decompressBrotliSync" | "zlib/iter.decompressDeflate" | "zlib/iter.decompressDeflateSync" | "zlib/iter.decompressGzip" | "zlib/iter.decompressGzipSync" | "zlib/iter.decompressZstd" | "zlib/iter.decompressZstdSync" | "import.meta.resolve" | "import.meta.dirname" | "import.meta.filename" | "import.meta.main")[]
 }]
 // ----- node/prefer-global/buffer -----
@@ -11882,9 +11946,9 @@ type OxfmtOxfmt = []|[{
       
       groupName?: string
       
-      modifiers?: string[]
+      modifiers?: ("default" | "named" | "side_effect" | "type" | "value" | "wildcard")[]
       
-      selector?: string
+      selector?: ("builtin" | "external" | "import" | "index" | "internal" | "parent" | "sibling" | "side_effect" | "side_effect_style" | "style" | "subpath" | "type")
     }[]
     
     groups?: (string | string[] | {
@@ -11957,7 +12021,13 @@ type OxfmtOxfmt = []|[{
   
   ignorePath?: (string | string[])
   
+  noIgnore?: (boolean | ("all" | "cli" | "config" | "vcs") | ("all" | "cli" | "config" | "vcs")[])
+  
   respectOxfmtDefaultIgnores?: boolean
+  
+  useCache?: boolean
+  
+  useCliConfig?: boolean
   
   useConfig?: boolean
   
@@ -12054,9 +12124,9 @@ type OxfmtOxfmt = []|[{
           
           groupName?: string
           
-          modifiers?: string[]
+          modifiers?: ("default" | "named" | "side_effect" | "type" | "value" | "wildcard")[]
           
-          selector?: string
+          selector?: ("builtin" | "external" | "import" | "index" | "internal" | "parent" | "sibling" | "side_effect" | "side_effect_style" | "style" | "subpath" | "type")
         }[]
         
         groups?: (string | string[] | {
@@ -12722,9 +12792,9 @@ type PerfectionistSortClasses = {
         flags?: string
       } | string))
       
-      modifiers?: ("async" | "protected" | "private" | "public" | "static" | "abstract" | "override" | "readonly" | "decorated" | "declare" | "optional")[]
+      modifiers?: ("static" | "declare" | "abstract" | "decorated" | "override" | "readonly" | "protected" | "private" | "public" | "optional" | "async")[]
       
-      selector?: ("accessor-property" | "index-signature" | "constructor" | "static-block" | "get-method" | "set-method" | "function-property" | "property" | "method")
+      selector?: ("function-property" | "accessor-property" | "property" | "constructor" | "get-method" | "set-method" | "method" | "index-signature" | "static-block")
       
       decoratorNamePattern?: (({
         
@@ -12763,9 +12833,9 @@ type PerfectionistSortClasses = {
         flags?: string
       } | string))
       
-      modifiers?: ("async" | "protected" | "private" | "public" | "static" | "abstract" | "override" | "readonly" | "decorated" | "declare" | "optional")[]
+      modifiers?: ("static" | "declare" | "abstract" | "decorated" | "override" | "readonly" | "protected" | "private" | "public" | "optional" | "async")[]
       
-      selector?: ("accessor-property" | "index-signature" | "constructor" | "static-block" | "get-method" | "set-method" | "function-property" | "property" | "method")
+      selector?: ("function-property" | "accessor-property" | "property" | "constructor" | "get-method" | "set-method" | "method" | "index-signature" | "static-block")
       
       decoratorNamePattern?: (({
         
@@ -12819,9 +12889,9 @@ type PerfectionistSortClasses = {
       flags?: string
     } | string))
     
-    modifiers?: ("async" | "protected" | "private" | "public" | "static" | "abstract" | "override" | "readonly" | "decorated" | "declare" | "optional")[]
+    modifiers?: ("static" | "declare" | "abstract" | "decorated" | "override" | "readonly" | "protected" | "private" | "public" | "optional" | "async")[]
     
-    selector?: ("accessor-property" | "index-signature" | "constructor" | "static-block" | "get-method" | "set-method" | "function-property" | "property" | "method")
+    selector?: ("function-property" | "accessor-property" | "property" | "constructor" | "get-method" | "set-method" | "method" | "index-signature" | "static-block")
     
     decoratorNamePattern?: (({
       
@@ -14495,9 +14565,9 @@ type PerfectionistSortImports = {
         flags?: string
       } | string))
       
-      modifiers?: ("default" | "multiline" | "named" | "require" | "side-effect" | "singleline" | "ts-equals" | "type" | "value" | "wildcard")[]
+      modifiers?: ("side-effect" | "type" | "value" | "ts-equals" | "require" | "default" | "wildcard" | "named" | "multiline" | "singleline")[]
       
-      selector?: ("side-effect-style" | "tsconfig-path" | "side-effect" | "external" | "internal" | "builtin" | "sibling" | "subpath" | "import" | "parent" | "index" | "style" | "type")
+      selector?: ("type" | "side-effect-style" | "side-effect" | "style" | "tsconfig-path" | "index" | "sibling" | "parent" | "subpath" | "internal" | "builtin" | "external" | "import")
     }, ...({
       
       elementNamePattern?: (({
@@ -14512,9 +14582,9 @@ type PerfectionistSortImports = {
         flags?: string
       } | string))
       
-      modifiers?: ("default" | "multiline" | "named" | "require" | "side-effect" | "singleline" | "ts-equals" | "type" | "value" | "wildcard")[]
+      modifiers?: ("side-effect" | "type" | "value" | "ts-equals" | "require" | "default" | "wildcard" | "named" | "multiline" | "singleline")[]
       
-      selector?: ("side-effect-style" | "tsconfig-path" | "side-effect" | "external" | "internal" | "builtin" | "sibling" | "subpath" | "import" | "parent" | "index" | "style" | "type")
+      selector?: ("type" | "side-effect-style" | "side-effect" | "style" | "tsconfig-path" | "index" | "sibling" | "parent" | "subpath" | "internal" | "builtin" | "external" | "import")
     })[]]
   } | {
     
@@ -14546,9 +14616,9 @@ type PerfectionistSortImports = {
       flags?: string
     } | string))
     
-    modifiers?: ("default" | "multiline" | "named" | "require" | "side-effect" | "singleline" | "ts-equals" | "type" | "value" | "wildcard")[]
+    modifiers?: ("side-effect" | "type" | "value" | "ts-equals" | "require" | "default" | "wildcard" | "named" | "multiline" | "singleline")[]
     
-    selector?: ("side-effect-style" | "tsconfig-path" | "side-effect" | "external" | "internal" | "builtin" | "sibling" | "subpath" | "import" | "parent" | "index" | "style" | "type")
+    selector?: ("type" | "side-effect-style" | "side-effect" | "style" | "tsconfig-path" | "index" | "sibling" | "parent" | "subpath" | "internal" | "builtin" | "external" | "import")
   })[]
   newlinesInside?: (("ignore" | number) | "newlinesBetween")
   
@@ -14696,9 +14766,9 @@ type PerfectionistSortInterfaces = {
         flags?: string
       } | string))
       
-      modifiers?: ("optional" | "required" | "multiline")[]
+      modifiers?: ("multiline" | "optional" | "required")[]
       
-      selector?: ("index-signature" | "member" | "method" | "property")
+      selector?: ("index-signature" | "method" | "property" | "member")
       
       elementValuePattern?: (({
         
@@ -14725,9 +14795,9 @@ type PerfectionistSortInterfaces = {
         flags?: string
       } | string))
       
-      modifiers?: ("optional" | "required" | "multiline")[]
+      modifiers?: ("multiline" | "optional" | "required")[]
       
-      selector?: ("index-signature" | "member" | "method" | "property")
+      selector?: ("index-signature" | "method" | "property" | "member")
       
       elementValuePattern?: (({
         
@@ -14771,9 +14841,9 @@ type PerfectionistSortInterfaces = {
       flags?: string
     } | string))
     
-    modifiers?: ("optional" | "required" | "multiline")[]
+    modifiers?: ("multiline" | "optional" | "required")[]
     
-    selector?: ("index-signature" | "member" | "method" | "property")
+    selector?: ("index-signature" | "method" | "property" | "member")
     
     elementValuePattern?: (({
       
@@ -15496,7 +15566,7 @@ type PerfectionistSortModules = []|[{
         flags?: string
       } | string))
       
-      modifiers?: ("async" | "declare" | "decorated" | "default" | "export")[]
+      modifiers?: ("arrow" | "declare" | "default" | "async" | "decorated" | "export")[]
       
       selector?: ("enum" | "function" | "interface" | "type" | "class")
       
@@ -15525,7 +15595,7 @@ type PerfectionistSortModules = []|[{
         flags?: string
       } | string))
       
-      modifiers?: ("async" | "declare" | "decorated" | "default" | "export")[]
+      modifiers?: ("arrow" | "declare" | "default" | "async" | "decorated" | "export")[]
       
       selector?: ("enum" | "function" | "interface" | "type" | "class")
       
@@ -15569,7 +15639,7 @@ type PerfectionistSortModules = []|[{
       flags?: string
     } | string))
     
-    modifiers?: ("async" | "declare" | "decorated" | "default" | "export")[]
+    modifiers?: ("arrow" | "declare" | "default" | "async" | "decorated" | "export")[]
     
     selector?: ("enum" | "function" | "interface" | "type" | "class")
     
@@ -15609,6 +15679,8 @@ type PerfectionistSortModules = []|[{
   newlinesBetween?: ("ignore" | number)
   
   additionalModuleBlockTypes?: string[]
+  
+  sortArrowFunctions?: boolean
   
   useExperimentalDependencyDetection?: boolean
   newlinesBetweenOverloadSignatures?: ("ignore" | number)
@@ -16086,9 +16158,9 @@ type PerfectionistSortObjectTypes = {
         flags?: string
       } | string))
       
-      modifiers?: ("optional" | "required" | "multiline")[]
+      modifiers?: ("multiline" | "optional" | "required")[]
       
-      selector?: ("index-signature" | "member" | "method" | "property")
+      selector?: ("index-signature" | "method" | "property" | "member")
       
       elementValuePattern?: (({
         
@@ -16115,9 +16187,9 @@ type PerfectionistSortObjectTypes = {
         flags?: string
       } | string))
       
-      modifiers?: ("optional" | "required" | "multiline")[]
+      modifiers?: ("multiline" | "optional" | "required")[]
       
-      selector?: ("index-signature" | "member" | "method" | "property")
+      selector?: ("index-signature" | "method" | "property" | "member")
       
       elementValuePattern?: (({
         
@@ -16161,9 +16233,9 @@ type PerfectionistSortObjectTypes = {
       flags?: string
     } | string))
     
-    modifiers?: ("optional" | "required" | "multiline")[]
+    modifiers?: ("multiline" | "optional" | "required")[]
     
-    selector?: ("index-signature" | "member" | "method" | "property")
+    selector?: ("index-signature" | "method" | "property" | "member")
     
     elementValuePattern?: (({
       
@@ -16346,7 +16418,7 @@ type PerfectionistSortObjects = {
       
       modifiers?: ("multiline")[]
       
-      selector?: ("member" | "method" | "property")
+      selector?: ("method" | "property" | "member")
       
       elementValuePattern?: (({
         
@@ -16375,7 +16447,7 @@ type PerfectionistSortObjects = {
       
       modifiers?: ("multiline")[]
       
-      selector?: ("member" | "method" | "property")
+      selector?: ("method" | "property" | "member")
       
       elementValuePattern?: (({
         
@@ -16421,7 +16493,7 @@ type PerfectionistSortObjects = {
     
     modifiers?: ("multiline")[]
     
-    selector?: ("member" | "method" | "property")
+    selector?: ("method" | "property" | "member")
     
     elementValuePattern?: (({
       
@@ -19545,6 +19617,17 @@ type YmlKeySpacing = []|[({
     afterColon?: boolean
   }
 })]
+// ----- yml/max-len -----
+type YmlMaxLen = []|[{
+  code?: number
+  comments?: number
+  tabWidth?: number
+  ignorePattern?: string
+  ignoreComments?: boolean
+  ignoreTrailingComments?: boolean
+  ignoreUrls?: boolean
+  ignoreStrings?: boolean
+}]
 // ----- yml/no-irregular-whitespace -----
 type YmlNoIrregularWhitespace = []|[{
   skipComments?: boolean
@@ -19669,4 +19752,4 @@ type Yoda = []|[("always" | "never")]|[("always" | "never"), {
   onlyEquality?: boolean
 }]
 // Names of all the configs
-export type ConfigNames = 'sxzz/global-ignores' | 'sxzz/gitignore' | 'sxzz/js/recommended' | 'sxzz/js' | 'sxzz/comments/recommended' | 'sxzz/comments' | 'sxzz/imports' | 'sxzz/unicorn/unopinionated' | 'sxzz/unicorn' | 'sxzz/node' | 'sxzz/jsdoc' | 'sxzz/regexp' | 'sxzz/de-morgan' | 'sxzz/e18e' | 'sxzz/typescript > typescript-eslint/base' | 'sxzz/typescript > typescript-eslint/eslint-recommended' | 'sxzz/typescript > typescript-eslint/recommended' | 'sxzz/typescript' | 'sxzz/typescript/dts-rules' | 'sxzz/typescript/cjs-rules' | 'sxzz/sort/imports' | 'sxzz/markdown/recommended/plugin' | 'sxzz/markdown/recommended/processor' | 'sxzz/markdown/recommended/code-blocks' | 'sxzz/markdown-rules' | 'sxzz/yaml/standard' | 'sxzz/yaml/standard' | 'sxzz/yaml/standard' | 'sxzz/yaml/standard' | 'sxzz/yaml' | 'sxzz/jsonc/recommended' | 'sxzz/jsonc/recommended' | 'sxzz/jsonc/recommended' | 'sxzz/jsonc' | 'sxzz/sort/package.json' | 'sxzz/sort/tsconfig' | 'sxzz/sort/pnpm-workspace' | 'sxzz/astro/base/plugin' | 'sxzz/astro/base' | 'sxzz/astro/base/javascript' | 'sxzz/astro/base/typescript' | 'sxzz/astro/recommended' | 'sxzz/vue/typescript > typescript-eslint/base' | 'sxzz/vue/typescript > typescript-eslint/eslint-recommended' | 'sxzz/vue/typescript > typescript-eslint/recommended' | 'sxzz/vue/typescript' | 'sxzz/vue' | 'sxzz/unocss' | 'sxzz/prettier' | 'sxzz/command' | 'sxzz/pnpm/package-json' | 'sxzz/pnpm/pnpm-workspace-yaml' | 'sxzz/baseline' | 'sxzz/special/cli' | 'sxzz/special/tests' | 'sxzz/special/allow-default-export' | 'sxzz/special/github' | 'sxzz/special/components' | 'sxzz/oxfmt'
+export type ConfigNames = 'sxzz/global-ignores' | 'sxzz/gitignore' | 'sxzz/js/recommended' | 'sxzz/js' | 'sxzz/comments/recommended' | 'sxzz/comments' | 'sxzz/imports' | 'sxzz/unicorn/unopinionated' | 'sxzz/unicorn' | 'sxzz/node' | 'sxzz/jsdoc' | 'sxzz/regexp' | 'sxzz/de-morgan' | 'sxzz/e18e' | 'sxzz/typescript > typescript-eslint/base' | 'sxzz/typescript > typescript-eslint/eslint-recommended' | 'sxzz/typescript > typescript-eslint/recommended' | 'sxzz/typescript' | 'sxzz/typescript/dts-rules' | 'sxzz/typescript/cjs-rules' | 'sxzz/sort/imports' | 'sxzz/markdown/recommended/plugin' | 'sxzz/markdown/recommended/processor' | 'sxzz/markdown/recommended/code-blocks' | 'sxzz/markdown-rules' | 'sxzz/yaml/standard' | 'sxzz/yaml/standard' | 'sxzz/yaml/standard' | 'sxzz/yaml/standard' | 'sxzz/yaml' | 'sxzz/jsonc/recommended' | 'sxzz/jsonc/recommended' | 'sxzz/jsonc/recommended' | 'sxzz/jsonc' | 'sxzz/sort/package.json' | 'sxzz/sort/tsconfig' | 'sxzz/sort/pnpm-workspace' | 'sxzz/astro/base/plugin' | 'sxzz/astro/base' | 'sxzz/astro/base/javascript' | 'sxzz/astro/base/typescript' | 'sxzz/astro/recommended' | 'sxzz/vue/typescript > typescript-eslint/base' | 'sxzz/vue/typescript > typescript-eslint/eslint-recommended' | 'sxzz/vue/typescript > typescript-eslint/recommended' | 'sxzz/vue/typescript' | 'sxzz/vue' | 'sxzz/unocss' | 'sxzz/oxfmt' | 'sxzz/command' | 'sxzz/pnpm/package-json' | 'sxzz/pnpm/pnpm-workspace-yaml' | 'sxzz/baseline' | 'sxzz/special/cli' | 'sxzz/special/tests' | 'sxzz/special/allow-default-export' | 'sxzz/special/github' | 'sxzz/special/components' | 'sxzz/prettier'

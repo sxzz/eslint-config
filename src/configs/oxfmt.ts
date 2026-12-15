@@ -1,28 +1,32 @@
-import { pluginPrettierRecommended } from '../plugins.ts'
-import { importWithError } from '../utils.ts'
+import { pluginOxfmt } from '../plugins.ts'
+import { getPrettierConflictRules } from '../utils.ts'
 import type { Config } from '../types.ts'
+import type { OxfmtRuleOptions } from 'eslint-plugin-oxfmt'
 
-// Oxfmt is Prettier-compatible, so the same stylistic rules conflict with it
-const rules = { ...pluginPrettierRecommended.rules }
-// eslint-disable-next-line unicorn/no-top-level-side-effects
-delete rules['prettier/prettier']
-// eslint-disable-next-line unicorn/no-top-level-side-effects
-delete rules['vue/html-self-closing']
-
-export const oxfmt = async (): Promise<Config[]> => {
-  const pluginOxfmt = await importWithError<
-    typeof import('eslint-plugin-oxfmt')
-  >('eslint-plugin-oxfmt')
-  return [
-    {
-      name: 'sxzz/oxfmt',
-      plugins: {
-        oxfmt: pluginOxfmt.default,
-      },
-      rules: {
-        ...rules,
-        'oxfmt/oxfmt': 'warn',
-      },
+/**
+ * Oxfmt support, formats with the Oxfmt config file.
+ * `options` are passed inline to `oxfmt/oxfmt` and take precedence over it.
+ */
+export const oxfmt = (options: OxfmtRuleOptions = {}): Config[] => [
+  {
+    name: 'sxzz/oxfmt',
+    plugins: {
+      oxfmt: pluginOxfmt,
     },
-  ]
-}
+    rules: {
+      // Oxfmt is Prettier-compatible, so the same stylistic rules conflict with it
+      ...getPrettierConflictRules(),
+      'oxfmt/oxfmt': [
+        'warn',
+        {
+          // Sorting is handled by ESLint rules, e.g. `sxzz/sort/imports`,
+          // `sxzz/sort/package.json` and `unocss/order`
+          sortImports: false,
+          sortPackageJson: false,
+          sortTailwindcss: false,
+          ...options,
+        },
+      ],
+    },
+  },
+]

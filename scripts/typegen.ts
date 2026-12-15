@@ -2,12 +2,12 @@ import { writeFile } from 'node:fs/promises'
 import { styleText } from 'node:util'
 import { flatConfigsToRulesDTS } from 'eslint-typegen/core'
 import { builtinRules } from 'eslint/use-at-your-own-risk'
-import { oxfmt } from '../src/configs/index.ts'
+import { prettier } from '../src/configs/index.ts'
 import { presetAll } from '../src/presets.ts'
 
 const configs = [
   ...(await presetAll()),
-  ...(await oxfmt()),
+  ...(await prettier()),
   {
     plugins: { '': { rules: Object.fromEntries(builtinRules) } },
   },

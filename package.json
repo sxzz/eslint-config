@@ -17,6 +17,7 @@
   "sideEffects": false,
   "exports": {
     ".": "./dist/index.mjs",
+    "./oxfmt": "./dist/oxfmt.mjs",
     "./package.json": "./package.json"
   },
   "files": [
@@ -43,7 +44,7 @@
     "test": "echo Skip",
     "lint": "eslint --max-warnings=0",
     "lint:fix": "pnpm run lint --fix",
-    "format": "prettier --write .",
+    "format": "oxfmt",
     "release": "bumpp",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "pnpm run build"
@@ -52,7 +53,9 @@
     "@unocss/eslint-plugin": ">=65.0.0",
     "eslint": "^9.5.0 || ^10.0.0",
     "eslint-plugin-astro": "^1.5.0 || ^2.0.0 || ^3.0.0",
-    "eslint-plugin-oxfmt": ">=0.30.0"
+    "eslint-plugin-prettier": "^5.0.0",
+    "oxfmt": ">=0.83.0",
+    "prettier": "^3.0.0"
   },
   "peerDependenciesMeta": {
     "@unocss/eslint-plugin": {
@@ -61,7 +64,10 @@
     "eslint-plugin-astro": {
       "optional": true
     },
-    "eslint-plugin-oxfmt": {
+    "eslint-plugin-prettier": {
+      "optional": true
+    },
+    "prettier": {
       "optional": true
     }
   },
@@ -81,9 +87,9 @@
     "eslint-plugin-jsdoc": "catalog:plugins",
     "eslint-plugin-jsonc": "catalog:plugins",
     "eslint-plugin-n": "catalog:plugins",
+    "eslint-plugin-oxfmt": "catalog:plugins",
     "eslint-plugin-perfectionist": "catalog:plugins",
     "eslint-plugin-pnpm": "catalog:plugins",
-    "eslint-plugin-prettier": "catalog:plugins",
     "eslint-plugin-regexp": "catalog:plugins",
     "eslint-plugin-sxzz": "catalog:plugins",
     "eslint-plugin-unicorn": "catalog:plugins",
@@ -97,24 +103,18 @@
   },
   "devDependencies": {
     "@eslint/config-inspector": "catalog:dev",
-    "@sxzz/prettier-config": "catalog:dev",
     "@types/node": "catalog:dev",
     "@typescript/native-preview": "catalog:dev",
     "@unocss/eslint-plugin": "catalog:plugins",
     "bumpp": "catalog:dev",
     "eslint": "catalog:",
     "eslint-plugin-astro": "catalog:plugins",
-    "eslint-plugin-oxfmt": "catalog:plugins",
+    "eslint-plugin-prettier": "catalog:plugins",
     "eslint-typegen": "catalog:dev",
     "oxfmt": "catalog:plugins",
-    "prettier": "catalog:dev",
     "rolldown-plugin-require-cjs": "catalog:dev",
     "tsdown": "catalog:dev",
     "tsdown-preset-sxzz": "catalog:",
     "typescript": "catalog:dev"
-  },
-  "resolutions": {
-    "@types/eslint": "-"
-  },
-  "prettier": "@sxzz/prettier-config"
+  }
 }

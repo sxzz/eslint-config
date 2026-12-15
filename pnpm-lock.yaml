@@ -202,9 +202,6 @@ catalogs:
     '@eslint/config-inspector':
       specifier: ^3.5.0
       version: 3.5.0
-    '@sxzz/prettier-config':
-      specifier: ^2.4.0
-      version: 2.4.0
     '@types/node':
       specifier: ^26.6.12
       version: 26.6.12
@@ -217,9 +214,6 @@ catalogs:
     eslint-typegen:
       specifier: ^2.3.2
       version: 2.3.2
-    prettier:
-      specifier: ^3.10.3
-      version: 3.10.3
     rolldown-plugin-require-cjs:
       specifier: ^0.4.2
       version: 0.4.2
@@ -368,15 +362,15 @@ importers:
       eslint-plugin-n:
         specifier: catalog:plugins
         version: 18.6.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
+      eslint-plugin-oxfmt:
+        specifier: catalog:plugins
+        version: 0.37.0(@astrojs/compiler-rs@0.5.3)(eslint@10.17.0(jiti@2.7.0))(oxfmt@0.83.0(@astrojs/compiler-rs@0.5.3))
       eslint-plugin-perfectionist:
         specifier: catalog:plugins
         version: 5.14.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-pnpm:
         specifier: catalog:plugins
         version: 1.9.1(eslint@10.17.0(jiti@2.7.0))
-      eslint-plugin-prettier:
-        specifier: catalog:plugins
-        version: 5.5.7(eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@2.7.0)))(eslint@10.17.0(jiti@2.7.0))(prettier@3.10.3)
       eslint-plugin-regexp:
         specifier: catalog:plugins
         version: 3.3.3(eslint@10.17.0(jiti@2.7.0))
@@ -401,6 +395,9 @@ importers:
       jsonc-eslint-parser:
         specifier: catalog:parsers
         version: 3.3.2
+      prettier:
+        specifier: ^3.0.0
+        version: 3.10.3
       typescript-eslint:
         specifier: catalog:plugins
         version: 8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
@@ -411,9 +408,6 @@ importers:
       '@eslint/config-inspector':
         specifier: catalog:dev
         version: 3.5.0(crossws@0.4.17(srvx@1.0.10))(eslint@10.17.0(jiti@2.7.0))(srvx@1.0.10)
-      '@sxzz/prettier-config':
-        specifier: catalog:dev
-        version: 2.4.0(prettier@3.10.3)
       '@types/node':
         specifier: catalog:dev
         version: 26.6.12
@@ -432,18 +426,15 @@ importers:
       eslint-plugin-astro:
         specifier: catalog:plugins
         version: 3.2.3(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript-eslint@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))
-      eslint-plugin-oxfmt:
+      eslint-plugin-prettier:
         specifier: catalog:plugins
-        version: 0.37.0(@astrojs/compiler-rs@0.5.3)(eslint@10.17.0(jiti@2.7.0))(oxfmt@0.83.0(@astrojs/compiler-rs@0.5.3))
+        version: 5.5.7(eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@2.7.0)))(eslint@10.17.0(jiti@2.7.0))(prettier@3.10.3)
       eslint-typegen:
         specifier: catalog:dev
         version: 2.3.2(eslint@10.17.0(jiti@2.7.0))
       oxfmt:
         specifier: catalog:plugins
         version: 0.83.0(@astrojs/compiler-rs@0.5.3)
-      prettier:
-        specifier: catalog:dev
-        version: 3.10.3
       rolldown-plugin-require-cjs:
         specifier: catalog:dev
         version: 0.4.2(rolldown@1.5.0)
@@ -872,10 +863,6 @@ packages:
     resolution: {integrity: sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  '@prettier/plugin-yuku@0.0.3':
-    resolution: {integrity: sha512-ViS5pgw2r19SMhniU83o9Eby+3cy7YfOfyEvfihT0OqB/GrlHJVBTK3U5bfasJ+tWxvZs8gnpbUGjni3cL57xQ==}
-    engines: {node: '>=14'}
-
   '@publint/pack@0.1.7':
     resolution: {integrity: sha512-4EDEmvxWtgsCnnVeBvtFIFZtUhPPt1+bA9JrSwU4Sa//6oKtzCSlGGXYJr44OD9aGISymbieJ4mCKHUygUDU+g==}
     engines: {node: '>=18'}
@@ -990,15 +977,6 @@ packages:
   '@sindresorhus/base62@1.0.0':
     resolution: {integrity: sha512-TeheYy0ILzBEI/CO55CP6zJCSdSWeRtGnHy8U8dWSUH4I68iqTsy7HkMktR4xakThc9jotkPQUXT4ITdbV7cHA==}
     engines: {node: '>=18'}
-
-  '@sxzz/prettier-config@2.4.0':
-    resolution: {integrity: sha512-82p44hsMbXDdxzPMxLIlvBn7Evna+/dkTnTrIYhDRsKFZmrU/fzfb7B0W+n0p8ClHHnvqyeK84yXbs2vRNG2yw==}
-    peerDependencies:
-      prettier: ^3.8.0
-      prettier-plugin-astro: ^0.14.1
-    peerDependenciesMeta:
-      prettier-plugin-astro:
-        optional: true
 
   '@tybys/wasm-util@0.10.5':
     resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
@@ -1227,19 +1205,9 @@ packages:
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
 
-  '@yuku-toolchain/darwin-arm64@0.28.0':
-    resolution: {integrity: sha512-ub1u+JMRrLcuDMN2VofXS1GMau5Irl/HKj8raDUN6hYihe/Ed7IVpT9ycqs7vWxQx1j4BPyXr+UOV3gVXVFooA==}
-    cpu: [arm64]
-    os: [darwin]
-
   '@yuku-toolchain/darwin-arm64@0.30.2':
     resolution: {integrity: sha512-OiAT1wBr+OE73Z4Q95CysZUwMhKPxhdJ5HpdmsUSjtbttTxgjebQb7KJFp6o4Zw0tkSDXkKLjnu8PajmG5aUdg==}
     cpu: [arm64]
-    os: [darwin]
-
-  '@yuku-toolchain/darwin-x64@0.28.0':
-    resolution: {integrity: sha512-S3XmN4T7nXBUdBAvIM/7/O1LpNXFg0E/9iaZO4S2fZrlxeYuvOKcgI9y6i0/2ddsWMJvMZ51cuxFTeesvRC41A==}
-    cpu: [x64]
     os: [darwin]
 
   '@yuku-toolchain/darwin-x64@0.30.2':
@@ -1247,19 +1215,9 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@yuku-toolchain/linux-arm64@0.28.0':
-    resolution: {integrity: sha512-kIK5JcpiGGBFZlLKuvjVmzqOmnCYSFXa1P8Vl+gZN6B+3G/1rTusBJqyMjKMNuXyMb+AYac6roGRpbcGH/LFUw==}
-    cpu: [arm64]
-    os: [linux]
-
   '@yuku-toolchain/linux-arm64@0.30.2':
     resolution: {integrity: sha512-/IfXZZCM1Uu9+tjMpba1NUqYsOCXg+4C2L5P8ZurcXK5tsIfsVaHhK9dXStc89GFOHVzNjGuLG1so84kwdp7Mw==}
     cpu: [arm64]
-    os: [linux]
-
-  '@yuku-toolchain/linux-x64@0.28.0':
-    resolution: {integrity: sha512-yCz0KECLdtk8G7VCwzYlC0xi70W29oB65oRUW7MA+lvaNEHkhK+ZLZzCveVkl3BVpLpkyBrznODX8UdbVBmpCg==}
-    cpu: [x64]
     os: [linux]
 
   '@yuku-toolchain/linux-x64@0.30.2':
@@ -1267,19 +1225,9 @@ packages:
     cpu: [x64]
     os: [linux]
 
-  '@yuku-toolchain/win32-arm64@0.28.0':
-    resolution: {integrity: sha512-d6M/3YJ/vJNQP32Yw/58KaVtp1D9nmP4C3C8HSTdhjiVTSmVQ4UX0+QT/iftH4G7VLGVZeI8wo5QhLF4rC2jgw==}
-    cpu: [arm64]
-    os: [win32]
-
   '@yuku-toolchain/win32-arm64@0.30.2':
     resolution: {integrity: sha512-eGg+ziV9CeHBKuXjfyMQcS6lmvbPiLMXuJ3u6qzqdgMchPWrIlnVFb4N7AZF5LiFLyO651SgL4yrbJ+jXzR+NQ==}
     cpu: [arm64]
-    os: [win32]
-
-  '@yuku-toolchain/win32-x64@0.28.0':
-    resolution: {integrity: sha512-aJ4h8oy9jYtfjh5hXXuIBrDvnkXfPUlKhxFumAArkK9TrnDAXo3Ixk3/S6xmjnPkkqobS7NyDLcSC/HZb2gjOg==}
-    cpu: [x64]
     os: [win32]
 
   '@yuku-toolchain/win32-x64@0.30.2':
@@ -2595,15 +2543,6 @@ packages:
     resolution: {integrity: sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==}
     engines: {node: '>=10'}
 
-  yuku@0.28.0:
-    resolution: {integrity: sha512-vzuml0lBwq8gYUujhLZn9AZwgPG1yPF1081ceOkTnEIM9bwgRnFUGAW5x2hTLC+qGI/iqu9PLs5Jko6rUn7YDA==}
-    engines: {node: '>=16.4.0'}
-    peerDependencies:
-      '@yuku-toolchain/wasm': 0.28.0
-    peerDependenciesMeta:
-      '@yuku-toolchain/wasm':
-        optional: true
-
   yuku@0.30.2:
     resolution: {integrity: sha512-kKeUUOX5Y8a0Yl21BVoNQKn0peozBH9TNmu2Y/8JR6ZaHwB4oMwhGq2MPbyvXt/ikIs0cSJo6BB8UATceEKW6A==}
     engines: {node: '>=16.4.0'}
@@ -2985,12 +2924,6 @@ snapshots:
 
   '@pkgr/core@0.3.6': {}
 
-  '@prettier/plugin-yuku@0.0.3':
-    dependencies:
-      yuku: 0.28.0
-    transitivePeerDependencies:
-      - '@yuku-toolchain/wasm'
-
   '@publint/pack@0.1.7':
     dependencies:
       tinyexec: 1.5.1
@@ -3052,13 +2985,6 @@ snapshots:
   '@rolldown/pluginutils@1.1.2': {}
 
   '@sindresorhus/base62@1.0.0': {}
-
-  '@sxzz/prettier-config@2.4.0(prettier@3.10.3)':
-    dependencies:
-      '@prettier/plugin-yuku': 0.0.3
-      prettier: 3.10.3
-    transitivePeerDependencies:
-      - '@yuku-toolchain/wasm'
 
   '@tybys/wasm-util@0.10.5':
     dependencies:
@@ -3277,37 +3203,19 @@ snapshots:
       - tsrs
       - typescript
 
-  '@yuku-toolchain/darwin-arm64@0.28.0':
-    optional: true
-
   '@yuku-toolchain/darwin-arm64@0.30.2':
-    optional: true
-
-  '@yuku-toolchain/darwin-x64@0.28.0':
     optional: true
 
   '@yuku-toolchain/darwin-x64@0.30.2':
     optional: true
 
-  '@yuku-toolchain/linux-arm64@0.28.0':
-    optional: true
-
   '@yuku-toolchain/linux-arm64@0.30.2':
-    optional: true
-
-  '@yuku-toolchain/linux-x64@0.28.0':
     optional: true
 
   '@yuku-toolchain/linux-x64@0.30.2':
     optional: true
 
-  '@yuku-toolchain/win32-arm64@0.28.0':
-    optional: true
-
   '@yuku-toolchain/win32-arm64@0.30.2':
-    optional: true
-
-  '@yuku-toolchain/win32-x64@0.28.0':
     optional: true
 
   '@yuku-toolchain/win32-x64@0.30.2':
@@ -4797,15 +4705,6 @@ snapshots:
   yaml@2.9.1: {}
 
   yocto-queue@0.1.0: {}
-
-  yuku@0.28.0:
-    optionalDependencies:
-      '@yuku-toolchain/darwin-arm64': 0.28.0
-      '@yuku-toolchain/darwin-x64': 0.28.0
-      '@yuku-toolchain/linux-arm64': 0.28.0
-      '@yuku-toolchain/linux-x64': 0.28.0
-      '@yuku-toolchain/win32-arm64': 0.28.0
-      '@yuku-toolchain/win32-x64': 0.28.0
 
   yuku@0.30.2:
     optionalDependencies:

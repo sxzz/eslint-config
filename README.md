@@ -5,11 +5,11 @@
 [![Unit Test][unit-test-src]][unit-test-href]
 
 A opinionated ESLint config preset for JavaScript, TypeScript, Vue, Astro,
-and Prettier.
+and Oxfmt.
 
 ## Features
 
-- Format with Prettier.
+- Format with [Oxfmt](https://oxc.rs/docs/guide/usage/formatter), or Prettier if it's detected.
 - Designed to work with TypeScript, Vue, Astro out-of-box.
 - Support JSON(5), YAML, Markdown...
 - Sort imports, `package.json`, `tsconfig.json`...
@@ -21,18 +21,20 @@ and Prettier.
 ## Install
 
 ```bash
-npm i -D @sxzz/eslint-config
+npm i -D @sxzz/eslint-config oxfmt
 ```
 
-Require Node.js >= 20.0.0, and ESLint >= 9.5.0.
+`oxfmt` is a required peer dependency.
+
+Require Node.js `^22.23.0 || ^24.15.0 || >=26.0.0`, and ESLint >= 9.5.0.
 
 ### Optional Dependencies
 
-| Feature | Optional Dependency            |
-| ------- | ------------------------------ |
-| Astro   | `eslint-plugin-astro`          |
-| UnoCSS  | `@unocss/eslint-plugin`        |
-| Oxfmt   | `eslint-plugin-oxfmt`, `oxfmt` |
+| Feature  | Optional Dependency                  |
+| -------- | ------------------------------------ |
+| Astro    | `eslint-plugin-astro`                |
+| UnoCSS   | `@unocss/eslint-plugin`              |
+| Prettier | `prettier`, `eslint-plugin-prettier` |
 
 ## Usage
 
@@ -41,8 +43,8 @@ import { sxzz } from '@sxzz/eslint-config'
 export default sxzz(
   // Features: it'll detect installed dependency and enable necessary features automatically
   {
-    prettier: true,
-    oxfmt: false, // auto detection, format with Oxfmt instead of Prettier
+    oxfmt: true, // or `oxfmt/oxfmt` rule options
+    prettier: false, // auto detection, format with Prettier instead of Oxfmt
     markdown: true,
     vue: true, // auto detection
     astro: false, // auto detection
@@ -68,7 +70,7 @@ import {
   // - Astro support (`eslint-plugin-astro` is required)
   // - Vue support
   // - UnoCSS support (`uno.config.ts` is required)
-  // - Prettier support
+  // - Oxfmt support (`oxfmt` is required)
   presetAll,
 } from '@sxzz/eslint-config'
 
@@ -77,11 +79,37 @@ export default presetAll
 
 See [preset.ts](./src/presets.ts) for more details.
 
+### Format Options
+
+Oxfmt is used by default. If Prettier is detected (installed, a Prettier config
+file, or the `prettier` field in `package.json`), Prettier is used instead,
+which requires `prettier` and `eslint-plugin-prettier`. Set `oxfmt: true` or
+`prettier: true` to choose explicitly.
+
+Oxfmt reads its own config file, the same one as the `oxfmt` CLI.
+`@sxzz/eslint-config/oxfmt` provides a shared config, with Oxfmt's sorting
+disabled since it's handled by ESLint rules:
+
+```ts
+// oxfmt.config.ts
+import { oxfmtConfig } from '@sxzz/eslint-config/oxfmt'
+import { defineConfig } from 'oxfmt'
+
+export default defineConfig({
+  ...oxfmtConfig,
+  // your overrides
+  ignorePatterns: [...oxfmtConfig.ignorePatterns, 'src/generated.ts'],
+})
+```
+
+`sortImports`, `sortPackageJson` and `sortTailwindcss` are also disabled in
+ESLint regardless of the config file.
+
 ## Comparing to [`@antfu/eslint-config`](https://github.com/antfu/eslint-config)
 
 Most of the rules are the same, but there are some differences:
 
-- Use [Prettier](https://prettier.io/) instead of [ESLint Stylistic](https://github.com/eslint-stylistic/eslint-stylistic).
+- Use [Oxfmt](https://oxc.rs/docs/guide/usage/formatter) (or [Prettier](https://prettier.io/)) instead of [ESLint Stylistic](https://github.com/eslint-stylistic/eslint-stylistic).
 - React and Svelte are not supported.
 - Maybe stricter and simpler.
 

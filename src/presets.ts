@@ -35,14 +35,15 @@ import {
 } from './configs/index.ts'
 import {
   hasAstro,
-  hasOxfmt,
   hasPnpmWorkspace,
+  hasPrettier,
   hasUnocss,
   hasVue,
 } from './env.ts'
 import type { ConfigNames } from './typegen.ts'
 import type { Config } from './types.ts'
 import type { Linter } from 'eslint'
+import type { OxfmtRuleOptions } from 'eslint-plugin-oxfmt'
 
 /** Ignore common files and include javascript support */
 export const presetJavaScript = (): Config[] => [
@@ -83,7 +84,7 @@ export const presetBasic = (): Config[] => [
  * - Astro support (`eslint-plugin-astro` is required)
  * - Vue support
  * - UnoCSS support (`uno.config.ts` is required)
- * - Prettier support
+ * - Oxfmt support (`oxfmt` is required)
  */
 export const presetAll = async (): Promise<Config[]> => [
   ...presetBasic(),
@@ -91,7 +92,7 @@ export const presetAll = async (): Promise<Config[]> => [
   ...(await astro()),
   ...vue(),
   ...(await unocss()),
-  ...prettier(),
+  ...oxfmt(),
   ...command(),
   ...(await pnpm()),
   ...baseline(),
@@ -109,13 +110,18 @@ export interface Options {
   /** markdown support. @default true */
   markdown?: boolean
   /**
-   * Oxfmt support, replaces Prettier by default. Auto-enable if `oxfmt` is detected.
-   * Requires `eslint-plugin-oxfmt`.
+   * Oxfmt support. Requires `oxfmt`.
+   * Formats with the Oxfmt config file, pass an object to set `oxfmt/oxfmt` rule options.
+   * @default true, or false if Prettier is enabled
    */
-  oxfmt?: boolean
+  oxfmt?: boolean | OxfmtRuleOptions
   /** pnpm support. Auto-enable if `pnpm-workspace.yaml` is found. */
   pnpm?: boolean
-  /** Prettier support. @default true, or false if `oxfmt` is enabled */
+  /**
+   * Prettier support, replaces Oxfmt.
+   * Requires `prettier` and `eslint-plugin-prettier`.
+   * Auto-enable if Prettier is installed or configured, unless `oxfmt` is set.
+   */
   prettier?: boolean
   /** UnoCSS support. Auto-enable if detected. */
   unocss?: boolean
@@ -135,12 +141,13 @@ export function sxzz(
     baseline: enableBaseline = true,
     command: enableCommand = true,
     markdown: enableMarkdown = true,
-    oxfmt: enableOxfmt = hasOxfmt(),
+    oxfmt: oxfmtOption,
     pnpm: enablePnpm = hasPnpmWorkspace(),
-    prettier: enablePrettier = !enableOxfmt,
+    prettier: enablePrettier = !oxfmtOption && hasPrettier(),
     unocss: enableUnocss = hasUnocss(),
     vue: enableVue = hasVue(),
   } = options
+  const enableOxfmt = oxfmtOption ?? !enablePrettier
 
   const configs: Awaitable<Config[]>[] = [presetBasic(), yml(), presetJsonc()]
   if (enableAstro) {
@@ -164,7 +171,7 @@ export function sxzz(
     configs.push(prettier())
   }
   if (enableOxfmt) {
-    configs.push(oxfmt())
+    configs.push(oxfmt(typeof enableOxfmt === 'object' ? enableOxfmt : {}))
   }
   if (enableCommand) {
     configs.push(command())

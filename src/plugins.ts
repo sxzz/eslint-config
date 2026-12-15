@@ -8,8 +8,7 @@ import pluginUnicorn from 'eslint-plugin-unicorn'
 import pluginVue from 'eslint-plugin-vuekit'
 import pluginNode from 'eslint-plugin-n'
 import pluginPerfectionist from 'eslint-plugin-perfectionist'
-import pluginPrettier from 'eslint-plugin-prettier'
-import pluginPrettierRecommended from 'eslint-plugin-prettier/recommended'
+import pluginOxfmt from 'eslint-plugin-oxfmt'
 import pluginUnusedImports from 'eslint-plugin-unused-imports'
 import pluginJsdoc from 'eslint-plugin-jsdoc'
 import pluginIgnore from 'eslint-config-flat-gitignore'
@@ -25,6 +24,8 @@ import configJs from '@eslint/js'
 // @ts-ignore
 import configComments from '@eslint-community/eslint-plugin-eslint-comments/configs'
 import configCommand from 'eslint-plugin-command/config'
+import configPrettier from 'eslint-config-prettier'
+import { rules as configPrettierOverrideRules } from 'eslint-config-prettier/prettier'
 
 import parserVue from 'vue-eslint-parser'
 
@@ -32,6 +33,8 @@ export {
   configCommand,
   configComments,
   configJs,
+  configPrettier,
+  configPrettierOverrideRules,
   parserVue,
   pluginAntfu,
   pluginDeMorgan,
@@ -42,10 +45,9 @@ export {
   pluginJsonc,
   pluginMarkdown,
   pluginNode,
+  pluginOxfmt,
   pluginPerfectionist,
   pluginPnpm,
-  pluginPrettier,
-  pluginPrettierRecommended,
   pluginSxzz,
   pluginUnicorn,
   pluginUnusedImports,

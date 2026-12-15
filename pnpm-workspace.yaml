@@ -21,12 +21,10 @@ catalog:
 catalogs:
   dev:
     '@eslint/config-inspector': ^3.5.0
-    '@sxzz/prettier-config': ^2.4.0
     '@types/node': ^26.6.12
     '@typescript/native-preview': npm:typescript@7.0.2
     bumpp: ^12.3.0
     eslint-typegen: ^2.3.2
-    prettier: ^3.10.3
     rolldown-plugin-require-cjs: ^0.4.2
     tsdown: ^0.23.10
     typescript: ^6.0.3
